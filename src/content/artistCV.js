@@ -138,8 +138,11 @@ const artistCV = {
 
 ## Recognition & Membership
 
+- Full Member, Anthromeda
+- Lifetime Member, ADAGP
+- Lifetime Member, Taylor Foundation
+- Honorary Full Member, Les Indépendants
 - Listed as an artist in Art Fabetic and the Global Directory of Artists, 2021
-- ADAGP
 - AIAM (Association Internationale André Malraux)
 - Korea Creative Art Association
 - Yongsan Art Association
@@ -283,8 +286,11 @@ const artistCV = {
 
 ## 회원 및 등재
 
+- Anthromeda 정회원
+- ADAGP 종신회원
+- 테일러 재단 종신회원
+- 앙데팡당 우대 정회원
 - Art Fabetic 사이트 & 글로벌 인명사전 등재작가, 2021
-- ⓒADAGP
 - AIAM 국제 앙드레 말로 협회
 - 대한민국 창작미술협회
 - 용산미술협회
