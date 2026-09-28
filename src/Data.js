@@ -7,8 +7,17 @@ const Data = {
   AboutEmailSubject: "Subject of the Email",
   AboutButtonText: "Say Hey!",
   
+  CatalogueUrl: "https://online.flipbuilder.com/crart1004/sgal/",
+
   // Articles and Press Coverage
   Articles: [
+    {
+      title: "Light Beyond Silence — Catalogue Raisonné (2006–2026)",
+      description: "Twenty years of SooNee's work in one 72-page catalogue: the “Her” series on hanji with ink, coffee and acrylic, a critique by Pierre Coureux (Président, Amitiés Internationales André Malraux), the artist's statement and full profile. Published 30 September 2026 (ISBN 979-11-221605-0-5). Read the full flipbook online.",
+      category: "catalog",
+      date: "2026-09-30",
+      externalUrl: "https://online.flipbuilder.com/crart1004/sgal/"
+    },
     {
       title: "Fondation Taylor Registration: Critical Essay - English Version",
       description: "Official critical essay for SooNee's registration with the prestigious Fondation Taylor in France. This English version contains the comprehensive artistic evaluation required for her lifetime membership application, prepared by AIAM Association under Pierre Coureux's direction.",
