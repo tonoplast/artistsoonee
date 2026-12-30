@@ -8,13 +8,7 @@ import Footer from "../components/Footer";
 import AboutCSS from "../css/About.module.css";
 import data from "../Data";
 import artistCV from "../content/artistCV";
-
-// Dynamically import the profile image
-const importAll = (r) => r.keys().map(r);
-const images = importAll(
-  require.context("../assets/profile", false, /\.(webp|png|jpg|jpeg|gif)$/)
-);
-const profileImage = images.length > 0 ? images[0] : null;
+import profileImage from "../assets/profile/profile.jpg";
 
 function About() {
   const [lang, setLang] = useState("en");
@@ -29,17 +23,11 @@ function About() {
   };
 
   return (
-    <div className={AboutCSS.container}>
+    <>
       <Header />
-      <div className={AboutCSS.content}>
+      <main className={AboutCSS.content}>
         <div className={AboutCSS.imageWrapper}>
-          {profileImage && (
-            <img
-              src={profileImage}
-              alt={content.name}
-              className={AboutCSS.image}
-            />
-          )}
+          <img src={profileImage} alt={content.name} className={AboutCSS.image} />
         </div>
         <div className={AboutCSS.textWrapper}>
           <div className={AboutCSS.headingRow}>
@@ -85,23 +73,23 @@ function About() {
             dangerouslySetInnerHTML={{ __html: content.contactInfo }}
           />
 
-          <div className={AboutCSS.buttonRow}>
-            <button onClick={handleClick} className={AboutCSS.contactButton}>
+          <div className="actions">
+            <button onClick={handleClick} className="button">
               {content.contactButtonLabel}
             </button>
             <Link
               to="/cv"
               target="_blank"
               rel="noopener noreferrer"
-              className={AboutCSS.secondaryButton}
+              className="button buttonQuiet"
             >
               {content.downloadLabel}
             </Link>
           </div>
         </div>
-      </div>
+      </main>
       <Footer />
-    </div>
+    </>
   );
 }
 

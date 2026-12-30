@@ -3,58 +3,30 @@ import FooterCSS from "../css/Footer.module.css";
 import data from "../Data";
 import { FaGlobe, FaInstagram, FaFacebookF, FaFacebookSquare, FaEnvelope } from "react-icons/fa";
 
+const links = [
+  ["Instagram", "https://instagram.com/Artistsoonee", FaInstagram],
+  ["Facebook profile", "https://facebook.com/soonhee.lee.31542", FaFacebookF],
+  ["Facebook page", "https://facebook.com/Artistsoonee", FaFacebookSquare],
+  ["ADAGP", "https://www.adagp.fr/en/identities/carte-numerique/1164242", FaGlobe],
+];
+
 function Footer() {
   return (
     <footer className={FooterCSS.footer}>
-      <p>{data.FooterText}</p>
       <div className={FooterCSS.social}>
-   
-        {/* Instagram link */}
-        <a
-          href="https://instagram.com/Artistsoonee"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <FaInstagram size={24} />
-        </a>
-        {/* Facebook link */}
-        <a
-          href="https://facebook.com/soonhee.lee.31542"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <FaFacebookF size={24} />
-        </a>
-        {/* Second Facebook link using a different icon for clarity */}
-        <a
-          href="https://facebook.com/Artistsoonee"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <FaFacebookSquare size={24} />
-        </a>
-       {/* Generic website link */}
-        <a
-          href="https://www.adagp.fr/en/identities/carte-numerique/1164242"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <FaGlobe size={24} />
-        </a>
-        {/* Email link */}
-        <a href="mailto:artistsoon@gmail.com">
-          <FaEnvelope size={24} />
+        {links.map(([label, url, Icon]) => (
+          <a key={url} href={url} aria-label={label} target="_blank" rel="noopener noreferrer">
+            <Icon size={22} />
+          </a>
+        ))}
+        <a href={`mailto:${data.AboutEmail}`} aria-label="Email">
+          <FaEnvelope size={22} />
         </a>
       </div>
-      <p style={{ marginTop: "5px", fontSize: "12px" }}>
-        Designed by{" "}
-        <a
-          href="https://github.com/tonoplast"
-          style={{ textDecoration: "none", color: "#F4A261" }}
-        >
-          tonoplast
-        </a>
-      </p>
+      <p>{data.FooterText}</p>
+      <small>
+        Designed by <a href="https://github.com/tonoplast">tonoplast</a>
+      </small>
     </footer>
   );
 }

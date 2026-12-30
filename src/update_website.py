@@ -1,0 +1,130 @@
+#!/usr/bin/env python3
+"""
+Update the gallery from the Master folder and its spreadsheet.
+
+Paintings.xlsx has one row per painting. Every row with "On website" set to yes
+gets a smaller image and a thumbnail, and its caption goes into works.json.
+Title, size and medium are only published when "Details checked" is yes.
+"Home page" holds the order on the home page, where 1 is the large first image.
+The files in the Master folder are only read, never changed.
+"""
+
+import json
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+from openpyxl import load_workbook
+from PIL import Image, ImageOps
+
+MASTER = Path("E:/Work_Korea/Mom/Master")
+SPREADSHEET = MASTER / "Paintings.xlsx"
+SRC = Path(__file__).resolve().parent
+GALLERY = SRC / "assets" / "images_gallery"
+THUMBS = SRC / "assets" / "images_gallery_thumbs"
+WORKS = SRC / "content" / "works.json"
+
+FULL_MAX = (1000, 1000)
+THUMB_MAX = (560, 560)
+Image.MAX_IMAGE_PIXELS = None  # Some scans are larger than Pillow's default limit.
+
+
+def export_image(source, full_path, thumb_path=None):
+    """Write the website image and optional thumbnail. Returns the image size."""
+    with Image.open(source) as img:
+        # Decode large JPEGs at reduced scale, which is much faster.
+        img.draft("RGB", (FULL_MAX[0] * 2, FULL_MAX[1] * 2))
+        img = ImageOps.exif_transpose(img).convert("RGB")
+    img.thumbnail(FULL_MAX, Image.LANCZOS)
+    img.save(full_path, quality=85, optimize=True, progressive=True)
+    size = img.size
+    if thumb_path:
+        img.thumbnail(THUMB_MAX, Image.LANCZOS)
+        img.save(thumb_path, quality=78, optimize=True, progressive=True)
+    return size
+
+
+def read_rows():
+    """Return the spreadsheet rows as dictionaries of text, keyed by column heading."""
+    sheet = load_workbook(SPREADSHEET, read_only=True, data_only=True)["Paintings"]
+    headings, *rows = sheet.iter_rows(values_only=True)
+    return [
+        {h: "" if v is None else str(v).strip() for h, v in zip(headings, row)}
+        for row in rows
+        if any(v not in (None, "") for v in row)
+    ]
+
+
+def find_problems(rows):
+    problems = []
+    seen = set()
+    home_seen = set()
+    for row in rows:
+        label = f'No. {row["No."] or "missing"} ({row["File in Master"] or "no file"})'
+        if not row["No."].isdigit():
+            problems.append(f"{label}: needs a whole number in No.")
+        elif row["No."] in seen:
+            problems.append(f"{label}: this No. is used twice")
+        seen.add(row["No."])
+        if not (row["Year"].isdigit() and len(row["Year"]) == 4):
+            problems.append(f"{label}: needs a four-digit year")
+        if not row["File in Master"] or not (MASTER / row["File in Master"]).is_file():
+            problems.append(f"{label}: file not found in the Master folder")
+        for column in ("On website", "Details checked"):
+            if row[column].lower() not in ("yes", "no", ""):
+                problems.append(f"{label}: {column} should be yes or no")
+        home = row["Home page"]
+        if home:
+            if not home.isdigit() or home in home_seen:
+                problems.append(f"{label}: Home page should be a whole number used only once")
+            if row["On website"].lower() != "yes":
+                problems.append(f"{label}: is on the home page, so On website should be yes")
+            home_seen.add(home)
+    if not home_seen:
+        problems.append("No row has a number in Home page")
+    return problems
+
+
+def export_work(row):
+    name = f'{int(row["No."]):05d}.jpg'
+    width, height = export_image(MASTER / row["File in Master"], GALLERY / name, THUMBS / name)
+    work = {"name": name, "year": row["Year"], "width": width, "height": height}
+    if row["Details checked"].lower() == "yes":
+        english, korean = row["English title"], row["Korean title"]
+        title = f"{english} ({korean})" if english and korean else english or korean
+        details = {"title": title, "size": row["Size"], "medium": row["Medium"]}
+        work.update({key: value for key, value in details.items() if value})
+    if row["Home page"]:
+        work["home"] = int(row["Home page"])
+    return work
+
+
+def main():
+    rows = read_rows()
+    problems = find_problems(rows)
+    chosen = [row for row in rows if row["On website"].lower() == "yes"]
+    if not chosen:
+        problems.append('No row has "On website" set to yes')
+    if problems:
+        sys.exit("Nothing was changed. Please fix the spreadsheet:\n" + "\n".join(problems))
+
+    with ProcessPoolExecutor(6) as pool:
+        works = list(pool.map(export_work, chosen))
+    works.sort(key=lambda work: (work["year"], work["name"]), reverse=True)
+    WORKS.write_text(json.dumps(works, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    names = {work["name"] for work in works}
+    for folder in (GALLERY, THUMBS):
+        for path in folder.glob("*.jpg"):
+            if path.name not in names:
+                path.unlink()
+    print(f"{len(works)} paintings on the website, {len(rows) - len(works)} kept off it.")
+
+    listed = {(MASTER / row["File in Master"]).resolve() for row in rows}
+    for path in sorted(MASTER.glob("*/*")):
+        if path.resolve() not in listed:
+            print(f"Not in the spreadsheet: {path.relative_to(MASTER)}")
+
+
+if __name__ == "__main__":
+    main()

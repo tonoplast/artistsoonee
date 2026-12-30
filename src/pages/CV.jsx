@@ -103,7 +103,7 @@ function CV() {
           </div>
           <button
             onClick={handleDownload}
-            className={CVCSS.toolbarButton}
+            className="button"
             disabled={isGeneratingPdf}
           >
             {isGeneratingPdf

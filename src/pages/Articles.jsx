@@ -39,10 +39,10 @@ function Articles() {
   };
 
   return (
-    <div className={ArticlesCSS.container}>
+    <>
       <Header />
       
-      <div className={ArticlesCSS.content}>
+      <main className={ArticlesCSS.content}>
         <div className={ArticlesCSS.header}>
           <h1 className={ArticlesCSS.title}>Articles & Press</h1>
           <p className={ArticlesCSS.subtitle}>
@@ -86,29 +86,10 @@ function Articles() {
           )}
         </div>
 
-        <div className={ArticlesCSS.stats}>
-          <div className={ArticlesCSS.statItem}>
-            <span className={ArticlesCSS.statNumber}>{data.Articles.length}</span>
-            <span className={ArticlesCSS.statLabel}>Total Articles</span>
-          </div>
-          <div className={ArticlesCSS.statItem}>
-            <span className={ArticlesCSS.statNumber}>
-              {new Set(data.Articles.map(article => article.category)).size}
-            </span>
-            <span className={ArticlesCSS.statLabel}>Categories</span>
-          </div>
-          <div className={ArticlesCSS.statItem}>
-            <span className={ArticlesCSS.statNumber}>
-              {new Set(data.Articles.map(article => new Date(article.date).getFullYear())).size}
-            </span>
-            <span className={ArticlesCSS.statLabel}>Years Covered</span>
-          </div>
-        </div>
-      </div>
-      
+      </main>
       <Footer />
-    </div>
+    </>
   );
 }
 
-export default Articles; 
+export default Articles;

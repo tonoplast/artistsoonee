@@ -1,12 +1,21 @@
 const Data = {
-  WebsiteTitle: "Portfolio | Artists",
-  HeaderTitle: "SooNee's Portfolio",
-  FooterText: "© 2025 SooNee's Portfolio. All rights reserved.",
+  WebsiteTitle: "SooNee | Korean Artist Lee Soon Hee",
+  HeaderTitle: "SooNee",
+  FooterText: `© ${new Date().getFullYear()} Lee Soon Hee (SooNee). All rights reserved.`,
   AboutEmail: "artistsoon@gmail.com",
   AboutContactInfo: "Feel free to reach out at <u>artistsoon@gmail.com</u>.<br></br>",
-  AboutEmailSubject: "Subject of the Email",
+  AboutEmailSubject: "Enquiry from your website",
   AboutButtonText: "Say Hey!",
   
+  HomeIntro:
+    "Lee Soon Hee, known as SooNee, is a South Korean artist who paints quiet, introspective figures in ink, coffee and acrylic on hanji, Korean mulberry paper.",
+  HomeAwards: [
+    { year: "2025", name: "Prix d'Excellence" },
+    { year: "2024", name: "Prix du Public" },
+    { year: "2022", name: "Prix de la Meilleure Artiste Globale" },
+    { year: "2019", name: "Prix du Public" },
+  ],
+
   CatalogueUrl: "https://online.flipbuilder.com/crart1004/sgal/",
 
   // Articles and Press Coverage

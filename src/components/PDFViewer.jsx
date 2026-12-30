@@ -1,12 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
-import { FaDownload, FaEye, FaTimes, FaChevronLeft, FaChevronRight, FaExternalLinkAlt } from 'react-icons/fa';
+import { FaDownload, FaEye, FaTimes, FaExternalLinkAlt } from 'react-icons/fa';
 import PDFViewerCSS from '../css/PDFViewer.module.css';
 
 const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [currentPage, setCurrentPage] = useState(1);
-  const [numPages, setNumPages] = useState(null);
   const [pdfFile, setPdfFile] = useState(null);
   const [isLoading, setIsLoading] = useState(false);
 
@@ -53,25 +51,6 @@ const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) 
 
   const closeModal = () => {
     setIsModalOpen(false);
-    setCurrentPage(1);
-  };
-
-  const nextPage = () => {
-    if (currentPage < numPages) {
-      setCurrentPage(currentPage + 1);
-    }
-  };
-
-  const prevPage = () => {
-    if (currentPage > 1) {
-      setCurrentPage(currentPage - 1);
-    }
-  };
-
-  // Note: onDocumentLoadSuccess is kept for future PDF.js integration if needed
-  // eslint-disable-next-line no-unused-vars
-  const onDocumentLoadSuccess = ({ numPages }) => {
-    setNumPages(numPages);
   };
 
   if (isLoading) {
@@ -91,26 +70,26 @@ const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) 
         <div className={PDFViewerCSS.date}>{date}</div>
       </div>
       
-      <div className={PDFViewerCSS.actions}>
+      <div className="actions">
         {externalUrl ? (
           <a
             href={externalUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className={`${PDFViewerCSS.actionButton} ${PDFViewerCSS.viewButton}`}
+            className="button"
           >
             <FaExternalLinkAlt /> Read Article
           </a>
         ) : (
           <>
             <button
-              className={`${PDFViewerCSS.actionButton} ${PDFViewerCSS.viewButton}`}
+              className="button"
               onClick={openModal}
             >
               <FaEye /> View
             </button>
             <button
-              className={`${PDFViewerCSS.actionButton} ${PDFViewerCSS.downloadButton}`}
+              className="button buttonQuiet"
               onClick={handleDownload}
             >
               <FaDownload /> Download
@@ -125,7 +104,7 @@ const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) 
           <div className={PDFViewerCSS.modal} onClick={(e) => e.stopPropagation()}>
             <div className={PDFViewerCSS.modalHeader}>
               <h3>{title}</h3>
-              <button className={PDFViewerCSS.closeButton} onClick={closeModal}>
+              <button className={PDFViewerCSS.closeButton} onClick={closeModal} aria-label="Close">
                 <FaTimes />
               </button>
             </div>
@@ -133,7 +112,7 @@ const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) 
             <div className={PDFViewerCSS.pdfContainer}>
               {pdfFile ? (
                 <iframe
-                  src={`${pdfFile}#page=${currentPage}`}
+                  src={pdfFile}
                   title={title}
                   className={PDFViewerCSS.pdfFrame}
                   onLoad={() => {
@@ -152,27 +131,8 @@ const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) 
             </div>
             
             <div className={PDFViewerCSS.modalFooter}>
-              <div className={PDFViewerCSS.pageControls}>
-                <button 
-                  className={PDFViewerCSS.pageButton}
-                  onClick={prevPage}
-                  disabled={currentPage <= 1}
-                >
-                  <FaChevronLeft />
-                </button>
-                <span className={PDFViewerCSS.pageInfo}>
-                  Page {currentPage} of {numPages || '...'}
-                </span>
-                <button 
-                  className={PDFViewerCSS.pageButton}
-                  onClick={nextPage}
-                  disabled={currentPage >= (numPages || 1)}
-                >
-                  <FaChevronRight />
-                </button>
-              </div>
               <button 
-                className={`${PDFViewerCSS.actionButton} ${PDFViewerCSS.downloadButton}`}
+                className="button buttonQuiet"
                 onClick={handleDownload}
               >
                 <FaDownload /> Download PDF
@@ -186,4 +146,4 @@ const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) 
   );
 };
 
-export default PDFViewer; 
+export default PDFViewer;

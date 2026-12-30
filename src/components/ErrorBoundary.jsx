@@ -33,29 +33,28 @@ class ErrorBoundary extends React.Component {
           minHeight: '100vh',
           padding: '20px',
           textAlign: 'center',
-          backgroundColor: '#222831',
-          color: 'white'
+          backgroundColor: '#f9f3e8',
+          color: '#211c18'
         }}>
           <h1 style={{ fontSize: '2rem', marginBottom: '1rem' }}>
             Something went wrong
           </h1>
-          <p style={{ fontSize: '1.1rem', marginBottom: '2rem', color: '#b0b0b0' }}>
+          <p style={{ fontSize: '1.1rem', marginBottom: '2rem', color: '#6b4a32' }}>
             We're sorry, but something unexpected happened. Please try refreshing the page.
           </p>
           <button
             onClick={() => window.location.reload()}
             style={{
               padding: '12px 24px',
-              backgroundColor: '#667eea',
+              backgroundColor: '#211c18',
               color: 'white',
               border: 'none',
-              borderRadius: '8px',
               fontSize: '1rem',
               cursor: 'pointer',
               transition: 'background-color 0.3s ease'
             }}
-            onMouseOver={(e) => e.target.style.backgroundColor = '#5a6fd8'}
-            onMouseOut={(e) => e.target.style.backgroundColor = '#667eea'}
+            onMouseOver={(e) => e.target.style.backgroundColor = '#6b4a32'}
+            onMouseOut={(e) => e.target.style.backgroundColor = '#211c18'}
           >
             Refresh Page
           </button>
