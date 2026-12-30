@@ -34,7 +34,7 @@ test.each([
   ["/", "SooNee"],
   ["/home", "SooNee"],
   ["/gallery", "Gallery"],
-  ["/about", "About Me"],
+  ["/about", "About the artist"],
   ["/articles", "Articles & Press"],
   ["/cv", "Lee Soon Hee"],
   ["/upload", "Page Not Found"],

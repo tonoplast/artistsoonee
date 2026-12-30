@@ -39,7 +39,8 @@ The full-size images are kept outside this repository, in `E:/Work_Korea/Mom/Mas
 1. Put a new image in its year folder and add a row with an unused `No.`, the year and the file, for example `2027/New painting.jpg`. To replace a photo, change `File in Master`.
 2. Set `On website` to yes. Title, size and medium only appear when `Details checked` is also yes.
 3. `Home page` sets the order on the home page. Number 1 is the large image at the top.
-4. Save and close the spreadsheet, then run:
+4. If a photo shows a border, fill in `Crop %` with the amount to cut from the left, top, right and bottom, for example `1, 0.4, 2, 0.4`. When it is empty, 0.4% is cut from each side.
+5. Save and close the spreadsheet, then run:
 
 ```bash
 uv run src/update_website.py

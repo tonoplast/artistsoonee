@@ -32,7 +32,7 @@ function Articles() {
       'press': 'Press Coverage',
       'interview': 'Interviews',
       'review': 'Reviews',
-      'catalog': 'Exhibition Catalogs',
+      'catalog': 'Catalogues and Essays',
       'statement': 'Artist Statements'
     };
     return categoryNames[category] || category;
@@ -75,7 +75,7 @@ function Articles() {
                 externalUrl={article.externalUrl}
                 title={article.title}
                 description={article.description}
-                category={article.category}
+                category={getCategoryDisplayName(article.category)}
                 date={article.date}
               />
             ))
