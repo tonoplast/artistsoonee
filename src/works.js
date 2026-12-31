@@ -4,10 +4,10 @@ const fullImages = require.context("./assets/images_gallery", false, /\.jpg$/);
 const thumbnails = require.context("./assets/images_gallery_thumbs", false, /\.jpg$/);
 
 // works.json is written by update_website.py, newest first.
-export const galleryWorks = works.map((work, index) => ({
+export const galleryWorks = works.map((work) => ({
   ...work,
-  // Counted from the oldest, so adding a new painting keeps the existing numbers.
-  position: `${works.length - index} / ${works.length}`,
+  // The No. in Paintings.xlsx, which is also at the end of the file name in Master.
+  number: parseInt(work.name, 10),
   src: fullImages(`./${work.name}`),
   thumb: thumbnails(`./${work.name}`),
   alt: `Painting by SooNee, ${work.year}, no. ${parseInt(work.name, 10)}`,

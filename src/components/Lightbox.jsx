@@ -72,7 +72,7 @@ function Lightbox({ works, index, onChange, onClose }) {
           <strong>{[work.title, work.year].filter(Boolean).join(", ")}</strong>
           {work.size && <span>{work.size}</span>}
           {work.medium && <span>{work.medium}</span>}
-          <small>{work.position}</small>
+          <small>{`No. ${work.number}`}</small>
         </figcaption>
       </figure>
       <button className={LightboxCSS.previous} onClick={() => step(-1)} aria-label="Previous painting">
