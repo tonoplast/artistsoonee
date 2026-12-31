@@ -1,0 +1,127 @@
+.main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 32px 80px;
+}
+
+.main h1 {
+  margin-bottom: 24px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 32px;
+}
+
+/* The gold line echoes the one beside the signature in the paintings. */
+.timeline {
+  position: sticky;
+  top: 24px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  border-left: 3px solid var(--gold);
+}
+
+.timeline a {
+  padding: 4px 0 4px 16px;
+  color: var(--coffee);
+  text-decoration: none;
+}
+
+.timeline a:hover,
+.timeline a[aria-current] {
+  color: var(--ink);
+}
+
+.timeline a[aria-current] {
+  font-weight: 700;
+  background: linear-gradient(var(--gold), var(--gold)) left center / 10px 3px no-repeat;
+}
+
+.main section {
+  margin-bottom: 56px;
+  scroll-margin-top: 24px;
+}
+
+.main section h2 {
+  margin-bottom: 14px;
+}
+
+/* Rows of equal height. Each painting keeps its own proportions. */
+.rows {
+  --row: 270px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.rows::after {
+  content: "";
+  flex-grow: 1000;
+}
+
+.rows button {
+  flex: var(--ratio) 1 calc(var(--row) * var(--ratio));
+  max-width: 100%;
+  aspect-ratio: var(--ratio);
+  padding: 0;
+  border: 0;
+  background: var(--paper-deep);
+  cursor: zoom-in;
+}
+
+.rows img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: opacity 0.2s ease;
+}
+
+.rows button:hover img {
+  opacity: 0.88;
+}
+
+@media (max-width: 760px) {
+  .main {
+    padding: 8px 14px 56px;
+  }
+
+  .layout {
+    display: block;
+  }
+
+  .timeline {
+    top: 0;
+    z-index: 10;
+    flex-direction: row;
+    margin: 0 -14px 24px;
+    padding: 0 6px;
+    overflow-x: auto;
+    border-left: 0;
+    border-bottom: 2px solid var(--gold);
+    background: var(--paper);
+    scrollbar-width: none;
+  }
+
+  .timeline a {
+    padding: 12px 10px;
+  }
+
+  .timeline a[aria-current] {
+    background-position: center bottom;
+    background-size: 24px 4px;
+  }
+
+  .main section {
+    scroll-margin-top: 64px;
+  }
+
+  .rows {
+    --row: 190px;
+    gap: 8px;
+  }
+}

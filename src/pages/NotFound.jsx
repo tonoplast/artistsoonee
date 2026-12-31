@@ -45,16 +45,16 @@ const styles = {
   title: {
     fontSize: "2.5rem",
     margin: "20px 0",
-    color: "lightgrey",
+    color: "var(--ink)",
   },
   message: {
     fontSize: "1.25rem",
-    color: "grey",
+    color: "var(--coffee)",
     marginBottom: "20px",
   },
   homeLink: {
     textDecoration: "none",
-    color: "#007bff",
+    color: "var(--ink)",
     fontSize: "1.25rem",
     fontWeight: "bold",
     marginTop: "20px",

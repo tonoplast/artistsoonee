@@ -1,65 +1,124 @@
-@import url('https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+  /* Stops browsers from forcing dark colours, which hid the ink in the logo. */
+  color-scheme: only light;
+  --paper: #f9f3e8;
+  --paper-deep: #ebdfc8;
+  --ink: #211c18;
+  --coffee: #6b4a32;
+  --gold: #b48a3a;
+  --line: #d8cab2;
+  --font: "Noto Sans KR", Arial, Verdana, sans-serif;
+}
 
 * {
   margin: 0;
   padding: 0;
 }
 
-.App {
-  font-family: "Aleo", serif;
-  font-optical-sizing: auto;
-  background-color: #222831;
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  padding-bottom: 90px;
-  background-color: #222831;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.7 var(--font);
 }
-.catalogueBadge {
+
+/* Hanji: mulberry fibres and uneven pulp over a gradation from light to warm. It stays still
+   while the page scrolls. */
+body::before {
+  content: "";
   position: fixed;
-  bottom: 30px;
-  left: 20px;
-  z-index: 1000;
-  display: flex;
-  align-items: flex-start;
-  background-color: #fcedda;
-  border-radius: 10px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
-  max-width: calc(100vw - 110px);
+  inset: 0;
+  z-index: -1;
+  background: url("./assets/others/hanji.webp") 0 0 / 600px,
+    url("./assets/others/hanji-patches.webp") 0 0 / 1100px,
+    radial-gradient(120% 90% at 30% 0%, #fdf9f1 0%, #f8f0e2 50%, #ebdcc2 100%);
 }
 
-.catalogueBadge a {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 4px 10px 10px;
-  color: #393E46;
-  text-decoration: none;
-  font-family: "Aleo", serif;
-}
-
-.catalogueBadge img {
-  width: 44px;
-  border-radius: 3px;
-}
-
-.catalogueBadge span {
+.App {
   display: flex;
   flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Pages are flex items here, so auto margins alone would shrink them. */
+.App > main {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.App > header {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
   font-weight: 600;
+  line-height: 1.15;
 }
 
-.catalogueBadge small {
-  font-weight: 400;
-  font-size: 0.75rem;
-  opacity: 0.8;
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
 }
 
-.catalogueBadge button {
-  background: none;
-  border: none;
-  color: #393E46;
-  font-size: 1.2rem;
+a {
+  color: var(--coffee);
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--coffee);
+  outline-offset: 3px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  font: 500 0.95rem/1.4 var(--font);
+  text-decoration: none;
   cursor: pointer;
-  padding: 4px 10px;
+}
+
+.button:hover {
+  border-color: var(--coffee);
+  background: var(--coffee);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.buttonQuiet {
+  background: none;
+  color: var(--ink);
+}
+
+.buttonQuiet:hover {
+  background: var(--paper-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }

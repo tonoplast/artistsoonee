@@ -1,14 +1,13 @@
 .scrollToTop {
-    position: fixed;
-    bottom: 30px;
-    right: 20px;
-    background-color: #fcedda;
-    color: #393E46;
-    padding: 15px;
-    border-radius: 10px;
-    cursor: pointer;
-    z-index: 1000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 20;
+  display: flex;
+  padding: 13px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
 }

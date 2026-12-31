@@ -1,109 +1,56 @@
-# Portfolio Template For Artists
+# SooNee: Artist Portfolio
 
-Welcome to the Artist Portfolio Template! This React-based web app offers a modern, responsive template for artists to beautifully display their work ✨
+Portfolio website of South Korean artist Lee Soon Hee (SooNee), who works with ink, coffee and acrylic on hanji (Korean mulberry paper).
 
-  <a href="https://discord.com/invite/33VBS64Ju5">
-    <img alt="Static Badge" src="https://img.shields.io/badge/For_Help-Discord_server-red?style=for-the-badge">
-  </a>
+Live site: [artistsoonee.vercel.app](https://artistsoonee.vercel.app)
 
-## Table of Contents
+## Pages
 
-- [Portfolio Template For Artists](#portfolio-template-for-artists)
-  - [Table of Contents](#table-of-contents)
-  - [Preview Portfolio](#preview-portfolio)
-  - [Features](#features)
-  - [Portfolio Website](#portfolio-website)
-  - [Usage \& Installation](#usage--installation)
-    - [For Non-Developers](#for-non-developers)
-    - [For Developers](#for-developers)
-  - [Update Favicon](#update-favicon)
-  - [Credits](#credits)
-  - [License](#license)
+- **Home**: introduction, selected works, catalogue and awards
+- **Gallery**: works from 2006 onwards, with a year timeline and full-screen viewer
+- **About**: biography and career history in English and Korean
+- **CV**: printable CV in both languages, with PDF download
+- **Articles**: press coverage, essays and catalogues
 
-## Preview Portfolio
+## Running locally
 
-You can view a live preview of the portfolio here [https://portfolio-template-for-artists.vercel.app/](https://portfolio-template-for-artists.vercel.app/).
+The site is built with React (Create React App) and needs Node.js.
 
-## Features
+```bash
+npm install
+npm start        # development server at http://localhost:3000
+npm run build    # production build in build/
+```
 
-- **Responsive Design:** This website is fully responsive across all devices.
-- **Dynamic Content:** Artists can enter their data and upload portfolio items to receive a ZIP file of the source code with their content.
+## Updating content
 
-## Portfolio Website
+| What | Where |
+| --- | --- |
+| Page title and description for search engines and shared links | `public/index.html` |
+| Site title, home introduction and awards, footer, email, catalogue link, articles | `src/Data.js` |
+| Logo, traced from SooNee's signature | `src/assets/others/logo.svg` |
+| Biography and CV, English and Korean | `src/content/artistCV.js` |
+| Article PDFs | `src/assets/articles/` |
+| Paintings, captions and home page selection | `Paintings.xlsx` in the Master folder, see below |
 
-> [!NOTE]
-> The Source Code for this portfolio can be found in the [Portfolio](https://github.com/rakshixh/Portfolio-Template-For-Artists/tree/main/Portfolio) folder in the repository.
+## Updating paintings
 
-> [!IMPORTANT]
-> Frontend is deployed in `Vercel` where as Backend is deployed in `Render`, since both are of `free tier` sometimes there will be an `error` or `delay of 50 seconds` for response from the backend. It is recommended to retry in case of an error!
+The full-size images are kept outside this repository, in `E:/Work_Korea/Mom/Master`, sorted by year. `Paintings.xlsx` in that folder has one row per painting.
 
-## Usage & Installation
+1. Put a new image in its year folder and add a row with an unused `No.`, the year and the file, for example `2027/New painting.jpg`. To replace a photo, change `File in Master`.
+2. Set `On website` to yes. Title, size and medium only appear when `Details checked` is also yes.
+3. `Home page` sets the order on the home page. Number 1 is the large image at the top.
+4. If a photo shows a border, fill in `Crop %` with the amount to cut from the left, top, right and bottom, for example `1, 0.4, 2, 0.4`. When it is empty, 0.4% is cut from each side.
+5. Save and close the spreadsheet, then run:
 
-### For Non-Developers
+```bash
+uv run src/update_website.py
+```
 
-1. If you're an artist, photographer, or anyone wanting a portfolio to showcase your work, visit this website [https://portfolio-template-for-artists.vercel.app/upload](https://portfolio-template-for-artists.vercel.app/upload)
-2. Here enter your all `data` that you need in portfolio and upload all the `portfolio items (jpeg/jpg/png/gif)` that you want to display in portfolio to get the `zip file of the source code` with your data & portfolio items.
-3. Extract the downloaded zip file.
-4. Go to [GitHub](https://github.com/) and create your account.
-5. Follow the steps given in this [YouTube Video](https://youtu.be/P75e8DgOxn8?si=0yPqAiYlBo4MQzCq) to upload the folder of the source code you previously downloaded.
-6. Now go to [Vercel](https://vercel.com/) and create your account using GitHub.
-7. Follow the steps given in this [YouTube Video](https://youtu.be/1tE_5yKhFsY?si=UDSh4EkDa_jcQjAv) to host the portfolio for free using vercel.
-8. Note: In vercel under `Configure Project` section for `Root Directory`, click on `Edit` button and type the name of the `portfolio folder` and click on `Deploy` button.
+This writes smaller images (up to 1000 px), thumbnails (up to 560 px) and `src/content/works.json`. Do not edit those by hand, because the next run replaces them. The script never changes the Master folder. If a row has a mistake or an image cannot be read, it reports the problem and changes nothing.
 
-### For Developers
+## Copyright and license
 
-1. **Clone the repository**
+Artwork, images and text © Lee Soon Hee (SooNee). All rights reserved.
 
-   ```bash
-   git clone https://github.com/rakshixh/Portfolio-Template-For-Artists.git
-   ```
-
-   - Open this folder in any `code editor` & open the `terminal`.
-
-2. **Entire Frontend (with upload page)**
-
-   ```bash
-   // To start the development server
-   npm start
-
-   // To build the entire frontend
-   npm run build
-   ```
-
-   - Open your browser and navigate to `http://localhost:3000`
-
-3. **To start the Backend server (upload and download zip api)**
-
-   ```bash
-   // Make sure to run the backend in new terminal
-   npm run server
-   ```
-
-   - Open your browser and navigate to `http://localhost:3001`
-
-4. **Only Portfolio (Frontend)**
-
-   ```bash
-   // To start the development server
-   npm run portfolio
-
-   //To build the portfolio
-   npm run build-portfolio
-   ```
-
-## Update Favicon
-
-1. Find the folder named `Public`.
-2. Delete the `favicon.ico`, `logo192.png` & `logo512.png`
-3. If you have an image in PNG, JPG, or JPEG format that you want to use as a favicon, simply rename it to `favicon.ico`. <br><br>For example, if your image is named `mylogo.jpg`, change its name and extension to `favicon.ico`. <br>
-   ![RenameToFavicon](https://github.com/rakshixh/Portfolio-Template-For-Artists/assets/83587918/e9b22d1b-3155-4b8e-a7e8-3361df6c495d)
-4. Now, place this image inside the `public` folder. Additionally, make two more copies of the same image, rename them to `logo192.png` and `logo512.png`, and place these copies in the `public` folder as well.
-
-## Credits
-
-- Images used in this project are from [Unsplash](https://unsplash.com/)
-- The YouTube links above aren't collaborations or ads; I found them useful for hosting your portfolio.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/rakshixh/Portfolio-Template-For-Artists/blob/main/LICENSE) file for details.
+The source code is covered by the MIT License in [LICENSE](LICENSE).

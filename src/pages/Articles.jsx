@@ -32,25 +32,25 @@ function Articles() {
       'press': 'Press Coverage',
       'interview': 'Interviews',
       'review': 'Reviews',
-      'catalog': 'Exhibition Catalogs',
+      'catalog': 'Catalogues and Essays',
       'statement': 'Artist Statements'
     };
     return categoryNames[category] || category;
   };
 
   return (
-    <div className={ArticlesCSS.container}>
+    <>
       <Header />
       
-      <div className={ArticlesCSS.content}>
-        <div className={ArticlesCSS.header}>
-          <h1 className={ArticlesCSS.title}>Articles & Press</h1>
+      <main className={ArticlesCSS.content}>
+        <div>
+          <h1>Articles & Press</h1>
           <p className={ArticlesCSS.subtitle}>
             Discover articles, interviews, reviews, and press coverage about SooNee's artistic journey and exhibitions.
           </p>
         </div>
 
-        <div className={ArticlesCSS.filters}>
+        <div>
           <div className={ArticlesCSS.filterButtons}>
             {categories.map(category => (
               <button
@@ -66,7 +66,7 @@ function Articles() {
           </div>
         </div>
 
-        <div className={ArticlesCSS.articlesGrid}>
+        <div>
           {filteredArticles.length > 0 ? (
             filteredArticles.map((article) => (
               <PDFViewer
@@ -75,7 +75,7 @@ function Articles() {
                 externalUrl={article.externalUrl}
                 title={article.title}
                 description={article.description}
-                category={article.category}
+                category={getCategoryDisplayName(article.category)}
                 date={article.date}
               />
             ))
@@ -86,29 +86,10 @@ function Articles() {
           )}
         </div>
 
-        <div className={ArticlesCSS.stats}>
-          <div className={ArticlesCSS.statItem}>
-            <span className={ArticlesCSS.statNumber}>{data.Articles.length}</span>
-            <span className={ArticlesCSS.statLabel}>Total Articles</span>
-          </div>
-          <div className={ArticlesCSS.statItem}>
-            <span className={ArticlesCSS.statNumber}>
-              {new Set(data.Articles.map(article => article.category)).size}
-            </span>
-            <span className={ArticlesCSS.statLabel}>Categories</span>
-          </div>
-          <div className={ArticlesCSS.statItem}>
-            <span className={ArticlesCSS.statNumber}>
-              {new Set(data.Articles.map(article => new Date(article.date).getFullYear())).size}
-            </span>
-            <span className={ArticlesCSS.statLabel}>Years Covered</span>
-          </div>
-        </div>
-      </div>
-      
+      </main>
       <Footer />
-    </div>
+    </>
   );
 }
 
-export default Articles; 
+export default Articles;

@@ -1,7 +1,6 @@
 import React, { useEffect } from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 import "./index.css";
-import { Toaster } from "react-hot-toast";
 import ErrorBoundary from "./components/ErrorBoundary";
 import Home from "./pages/Home";
 import Gallery from "./pages/Gallery";
@@ -9,7 +8,20 @@ import About from "./pages/About";
 import CV from "./pages/CV";
 import Articles from "./pages/Articles";
 import NotFound from "./pages/NotFound";
-import Upload from "./pages/Upload";
+
+// Without this, a link in the footer opens the next page already scrolled down.
+// Links such as /gallery#y2019 go to that section instead.
+function StartAtTop() {
+  const { pathname, hash } = useLocation();
+  useEffect(() => {
+    const section = hash && document.getElementById(hash.slice(1));
+    if (section) section.scrollIntoView();
+    else window.scrollTo({ top: 0, behavior: "instant" });
+    // The browser handles hash links within a page.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pathname]);
+  return null;
+}
 
 const App = () => {
   useEffect(() => {
@@ -28,6 +40,7 @@ const App = () => {
     <ErrorBoundary>
       <div className="App">
         <Router>
+          <StartAtTop />
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/home" element={<Home />} />
@@ -36,10 +49,8 @@ const App = () => {
             <Route path="/cv" element={<CV />} />
             <Route path="/articles" element={<Articles />} />
             <Route path="*" element={<NotFound />} />
-            <Route path="/upload" element={<Upload />} />
           </Routes>
         </Router>
-        <Toaster />
       </div>
     </ErrorBoundary>
   );

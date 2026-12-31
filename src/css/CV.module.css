@@ -1,6 +1,6 @@
 .page {
     min-height: 100vh;
-    background-color: #2b2b2b;
+    background-color: var(--paper-deep);
     padding: 24px 16px 64px;
     box-sizing: border-box;
 }
@@ -15,7 +15,7 @@
 }
 
 .backLink {
-    color: white;
+    color: var(--coffee);
     text-decoration: none;
     font-size: 0.95em;
     transition: opacity 0.2s ease;
@@ -34,8 +34,8 @@
 .langSwitcher {
     display: inline-flex;
     align-items: center;
-    background-color: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: transparent;
+    border: 1px solid var(--coffee);
     border-radius: 20px;
     padding: 3px 6px;
     gap: 4px;
@@ -45,7 +45,7 @@
 .langTab {
     background: none;
     border: none;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--coffee);
     font-size: 0.85rem;
     font-weight: 600;
     padding: 4px 10px;
@@ -55,42 +55,18 @@
 }
 
 .langTab:hover:not(.langTabActive) {
-    color: #ffffff;
+    color: var(--ink);
 }
 
 .langTabActive {
-    background-color: tomato;
+    background-color: var(--ink);
     color: #ffffff;
-    box-shadow: 0 2px 6px rgba(255, 99, 71, 0.35);
 }
 
 .langDivider {
-    color: rgba(255, 255, 255, 0.2);
+    color: var(--coffee);
     font-size: 0.75rem;
     user-select: none;
-}
-
-.toolbarButton {
-    padding: 8px 18px;
-    background-color: tomato;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 0.9em;
-    font-weight: bold;
-    transition: all 0.2s ease;
-    box-shadow: 0 2px 6px rgba(255, 99, 71, 0.3);
-}
-
-.toolbarButton:hover:not(:disabled) {
-    background-color: #ff5233;
-    transform: translateY(-1px);
-}
-
-.toolbarButton:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
 }
 
 .sheet {
@@ -99,8 +75,8 @@
     background-color: white;
     color: #1a1a1a;
     padding: 48px;
-    border-radius: 4px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+    font-size: 1rem;
+    box-shadow: 0 4px 16px rgba(60, 40, 20, 0.2);
     box-sizing: border-box;
 }
 
