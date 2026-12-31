@@ -232,7 +232,7 @@
  },
  {
   "name": "00370.jpg",
-  "year": "2026",
+  "year": "2025",
   "width": 704,
   "height": 1000,
   "title": "Hidden Gaze",
@@ -521,23 +521,11 @@
  {
   "name": "00329.jpg",
   "year": "2024",
-  "width": 831,
-  "height": 1000
- },
- {
-  "name": "00328.jpg",
-  "year": "2024",
   "width": 803,
   "height": 1000
  },
  {
-  "name": "00327.jpg",
-  "year": "2024",
-  "width": 800,
-  "height": 1000
- },
- {
-  "name": "00326.jpg",
+  "name": "00328.jpg",
   "year": "2024",
   "width": 817,
   "height": 1000,
@@ -546,13 +534,25 @@
   "medium": "Hanji, ink, coffee and acrylic on canvas"
  },
  {
-  "name": "00325.jpg",
+  "name": "00327.jpg",
   "year": "2024",
   "width": 817,
   "height": 1000,
   "title": "From Within (깊은 곳에서)",
   "size": "65.1 x 53 cm",
   "medium": "Hanji, ink, coffee and acrylic on canvas"
+ },
+ {
+  "name": "00326.jpg",
+  "year": "2024",
+  "width": 817,
+  "height": 1000
+ },
+ {
+  "name": "00325.jpg",
+  "year": "2024",
+  "width": 817,
+  "height": 1000
  },
  {
   "name": "00324.jpg",
@@ -563,18 +563,6 @@
  {
   "name": "00323.jpg",
   "year": "2024",
-  "width": 817,
-  "height": 1000
- },
- {
-  "name": "00322.jpg",
-  "year": "2024",
-  "width": 817,
-  "height": 1000
- },
- {
-  "name": "00321.jpg",
-  "year": "2024",
   "width": 805,
   "height": 1000,
   "title": "Her - Fragments of Identity",
@@ -582,73 +570,85 @@
   "home": 7
  },
  {
-  "name": "00320.jpg",
+  "name": "00322.jpg",
   "year": "2024",
   "width": 806,
   "height": 1000
  },
  {
-  "name": "00319.jpg",
+  "name": "00321.jpg",
   "year": "2024",
   "width": 744,
   "height": 1000
  },
  {
-  "name": "00318.jpg",
+  "name": "00320.jpg",
   "year": "2024",
   "width": 781,
   "height": 1000
  },
  {
-  "name": "00317.jpg",
+  "name": "00319.jpg",
   "year": "2024",
   "width": 779,
   "height": 1000
  },
  {
-  "name": "00316.jpg",
+  "name": "00318.jpg",
   "year": "2024",
   "width": 776,
   "height": 1000
  },
  {
-  "name": "00315.jpg",
+  "name": "00317.jpg",
   "year": "2024",
   "width": 780,
+  "height": 1000
+ },
+ {
+  "name": "00316.jpg",
+  "year": "2024",
+  "width": 1000,
+  "height": 991
+ },
+ {
+  "name": "00315.jpg",
+  "year": "2024",
+  "width": 1000,
   "height": 1000
  },
  {
   "name": "00314.jpg",
   "year": "2024",
   "width": 1000,
-  "height": 991
+  "height": 1000
  },
  {
   "name": "00313.jpg",
   "year": "2024",
-  "width": 1000,
+  "width": 979,
   "height": 1000
  },
  {
   "name": "00312.jpg",
   "year": "2024",
   "width": 1000,
-  "height": 1000
+  "height": 965,
+  "title": "Deepening (침잠)",
+  "size": "20 x 20 cm",
+  "medium": "Hanji, ink, coffee and acrylic on canvas"
  },
  {
   "name": "00311.jpg",
   "year": "2024",
-  "width": 979,
+  "width": 613,
   "height": 1000
  },
  {
   "name": "00310.jpg",
   "year": "2024",
-  "width": 1000,
-  "height": 965,
-  "title": "Deepening (침잠)",
-  "size": "20 x 20 cm",
-  "medium": "Hanji, ink, coffee and acrylic on canvas"
+  "width": 612,
+  "height": 1000
  },
  {
   "name": "00309.jpg",
@@ -659,13 +659,13 @@
  {
   "name": "00308.jpg",
   "year": "2024",
-  "width": 612,
+  "width": 717,
   "height": 1000
  },
  {
   "name": "00307.jpg",
   "year": "2024",
-  "width": 613,
+  "width": 719,
   "height": 1000
  },
  {
@@ -677,18 +677,6 @@
  {
   "name": "00305.jpg",
   "year": "2024",
-  "width": 719,
-  "height": 1000
- },
- {
-  "name": "00304.jpg",
-  "year": "2024",
-  "width": 717,
-  "height": 1000
- },
- {
-  "name": "00303.jpg",
-  "year": "2024",
   "width": 833,
   "height": 1000,
   "title": "Pray (기도)",
@@ -696,9 +684,21 @@
   "medium": "Hanji, ink, coffee and acrylic on canvas"
  },
  {
-  "name": "00302.jpg",
+  "name": "00304.jpg",
   "year": "2024",
   "width": 725,
+  "height": 1000
+ },
+ {
+  "name": "00303.jpg",
+  "year": "2023",
+  "width": 831,
+  "height": 1000
+ },
+ {
+  "name": "00302.jpg",
+  "year": "2023",
+  "width": 800,
   "height": 1000
  },
  {
@@ -746,18 +746,6 @@
  {
   "name": "00295.jpg",
   "year": "2023",
-  "width": 735,
-  "height": 1000
- },
- {
-  "name": "00294.jpg",
-  "year": "2023",
-  "width": 736,
-  "height": 1000
- },
- {
-  "name": "00293.jpg",
-  "year": "2023",
   "width": 840,
   "height": 1000,
   "title": "Weight of Silence (침묵의 무게)",
@@ -765,15 +753,27 @@
   "medium": "Hanji, ink, coffee and acrylic on canvas"
  },
  {
-  "name": "00292.jpg",
+  "name": "00294.jpg",
   "year": "2023",
   "width": 826,
   "height": 1000
  },
  {
-  "name": "00291.jpg",
+  "name": "00293.jpg",
   "year": "2023",
   "width": 840,
+  "height": 1000
+ },
+ {
+  "name": "00292.jpg",
+  "year": "2023",
+  "width": 738,
+  "height": 1000
+ },
+ {
+  "name": "00291.jpg",
+  "year": "2023",
+  "width": 738,
   "height": 1000
  },
  {
@@ -791,65 +791,41 @@
  {
   "name": "00288.jpg",
   "year": "2023",
-  "width": 738,
+  "width": 689,
   "height": 1000
  },
  {
   "name": "00287.jpg",
   "year": "2023",
-  "width": 738,
+  "width": 688,
   "height": 1000
  },
  {
   "name": "00286.jpg",
   "year": "2023",
-  "width": 689,
+  "width": 738,
   "height": 1000
  },
  {
   "name": "00285.jpg",
   "year": "2023",
-  "width": 688,
+  "width": 738,
   "height": 1000
  },
  {
   "name": "00284.jpg",
   "year": "2023",
-  "width": 689,
+  "width": 672,
   "height": 1000
  },
  {
   "name": "00283.jpg",
   "year": "2023",
-  "width": 738,
+  "width": 672,
   "height": 1000
  },
  {
   "name": "00282.jpg",
-  "year": "2023",
-  "width": 738,
-  "height": 1000
- },
- {
-  "name": "00281.jpg",
-  "year": "2023",
-  "width": 738,
-  "height": 1000
- },
- {
-  "name": "00280.jpg",
-  "year": "2023",
-  "width": 672,
-  "height": 1000
- },
- {
-  "name": "00279.jpg",
-  "year": "2023",
-  "width": 672,
-  "height": 1000
- },
- {
-  "name": "00278.jpg",
   "year": "2023",
   "width": 672,
   "height": 1000,
@@ -858,134 +834,158 @@
   "medium": "Hanji, ink, coffee and acrylic on canvas"
  },
  {
-  "name": "00277.jpg",
+  "name": "00281.jpg",
   "year": "2023",
   "width": 672,
   "height": 1000
  },
  {
-  "name": "00276.jpg",
+  "name": "00280.jpg",
   "year": "2023",
   "width": 780,
   "height": 1000
  },
  {
-  "name": "00275.jpg",
+  "name": "00279.jpg",
   "year": "2023",
   "width": 752,
   "height": 1000
  },
  {
-  "name": "00274.jpg",
+  "name": "00278.jpg",
   "year": "2023",
   "width": 652,
   "height": 1000
  },
  {
-  "name": "00273.jpg",
+  "name": "00277.jpg",
   "year": "2023",
   "width": 640,
   "height": 1000
  },
  {
-  "name": "00272.jpg",
-  "year": "2023",
-  "width": 658,
-  "height": 1000
- },
- {
-  "name": "00271.jpg",
+  "name": "00276.jpg",
   "year": "2023",
   "width": 735,
   "height": 1000
  },
  {
+  "name": "00275.jpg",
+  "year": "2023",
+  "width": 682,
+  "height": 1000
+ },
+ {
+  "name": "00274.jpg",
+  "year": "2023",
+  "width": 743,
+  "height": 1000
+ },
+ {
+  "name": "00273.jpg",
+  "year": "2023",
+  "width": 743,
+  "height": 1000
+ },
+ {
+  "name": "00272.jpg",
+  "year": "2023",
+  "width": 743,
+  "height": 1000
+ },
+ {
+  "name": "00271.jpg",
+  "year": "2023",
+  "width": 743,
+  "height": 1000
+ },
+ {
   "name": "00270.jpg",
   "year": "2023",
-  "width": 679,
+  "width": 683,
   "height": 1000
  },
  {
   "name": "00269.jpg",
   "year": "2023",
-  "width": 682,
+  "width": 683,
   "height": 1000
  },
  {
   "name": "00268.jpg",
   "year": "2023",
-  "width": 682,
+  "width": 683,
   "height": 1000
  },
  {
   "name": "00267.jpg",
-  "year": "2023",
-  "width": 743,
+  "year": "2022",
+  "width": 735,
   "height": 1000
  },
  {
   "name": "00266.jpg",
-  "year": "2023",
-  "width": 743,
+  "year": "2022",
+  "width": 736,
   "height": 1000
  },
  {
   "name": "00265.jpg",
-  "year": "2023",
-  "width": 738,
+  "year": "2022",
+  "width": 689,
   "height": 1000
  },
  {
   "name": "00264.jpg",
-  "year": "2023",
-  "width": 743,
+  "year": "2022",
+  "width": 738,
   "height": 1000
  },
  {
   "name": "00263.jpg",
-  "year": "2023",
-  "width": 743,
+  "year": "2022",
+  "width": 658,
   "height": 1000
  },
  {
   "name": "00262.jpg",
-  "year": "2023",
-  "width": 743,
+  "year": "2022",
+  "width": 679,
   "height": 1000
  },
  {
   "name": "00261.jpg",
-  "year": "2023",
-  "width": 683,
+  "year": "2022",
+  "width": 682,
   "height": 1000
  },
  {
   "name": "00260.jpg",
-  "year": "2023",
-  "width": 683,
+  "year": "2022",
+  "width": 738,
   "height": 1000
  },
  {
   "name": "00259.jpg",
-  "year": "2023",
-  "width": 683,
+  "year": "2022",
+  "width": 743,
   "height": 1000
  },
  {
   "name": "00258.jpg",
-  "year": "2023",
+  "year": "2022",
   "width": 683,
   "height": 1000
  },
  {
   "name": "00257.jpg",
-  "year": "2023",
+  "year": "2022",
   "width": 683,
   "height": 1000
  },
  {
   "name": "00256.jpg",
-  "year": "2023",
+  "year": "2022",
   "width": 683,
   "height": 1000
  },
@@ -1076,19 +1076,19 @@
  {
   "name": "00241.jpg",
   "year": "2022",
-  "width": 670,
+  "width": 777,
   "height": 1000
  },
  {
   "name": "00240.jpg",
   "year": "2022",
-  "width": 777,
+  "width": 993,
   "height": 1000
  },
  {
   "name": "00239.jpg",
-  "year": "2022",
-  "width": 993,
+  "year": "2021",
+  "width": 670,
   "height": 1000
  },
  {
@@ -1100,43 +1100,43 @@
  {
   "name": "00237.jpg",
   "year": "2021",
-  "width": 707,
+  "width": 679,
   "height": 1000
  },
  {
   "name": "00236.jpg",
   "year": "2021",
-  "width": 679,
+  "width": 730,
   "height": 1000
  },
  {
   "name": "00235.jpg",
   "year": "2021",
-  "width": 730,
+  "width": 720,
   "height": 1000
  },
  {
   "name": "00234.jpg",
   "year": "2021",
-  "width": 720,
+  "width": 729,
   "height": 1000
  },
  {
   "name": "00233.jpg",
   "year": "2021",
-  "width": 729,
+  "width": 868,
   "height": 1000
  },
  {
   "name": "00232.jpg",
   "year": "2021",
-  "width": 868,
+  "width": 801,
   "height": 1000
  },
  {
   "name": "00231.jpg",
-  "year": "2021",
-  "width": 801,
+  "year": "2020",
+  "width": 707,
   "height": 1000
  },
  {
@@ -1178,71 +1178,35 @@
  {
   "name": "00224.jpg",
   "year": "2020",
-  "width": 661,
+  "width": 725,
   "height": 1000
  },
  {
   "name": "00223.jpg",
   "year": "2020",
-  "width": 634,
+  "width": 742,
   "height": 1000
  },
  {
   "name": "00222.jpg",
   "year": "2020",
-  "width": 652,
+  "width": 718,
   "height": 1000
  },
  {
   "name": "00221.jpg",
   "year": "2020",
-  "width": 652,
-  "height": 1000
- },
- {
-  "name": "00220.jpg",
-  "year": "2020",
-  "width": 658,
-  "height": 1000
- },
- {
-  "name": "00219.jpg",
-  "year": "2020",
-  "width": 658,
-  "height": 1000
- },
- {
-  "name": "00218.jpg",
-  "year": "2020",
-  "width": 725,
-  "height": 1000
- },
- {
-  "name": "00217.jpg",
-  "year": "2020",
-  "width": 742,
-  "height": 1000
- },
- {
-  "name": "00216.jpg",
-  "year": "2020",
-  "width": 718,
-  "height": 1000
- },
- {
-  "name": "00215.jpg",
-  "year": "2020",
   "width": 1000,
   "height": 786
  },
  {
-  "name": "00214.jpg",
+  "name": "00220.jpg",
   "year": "2020",
   "width": 673,
   "height": 1000
  },
  {
-  "name": "00213.jpg",
+  "name": "00219.jpg",
   "year": "2020",
   "width": 655,
   "height": 1000,
@@ -1251,55 +1215,55 @@
   "medium": "Hanji, ink, coffee and acrylic on canvas"
  },
  {
-  "name": "00212.jpg",
+  "name": "00218.jpg",
   "year": "2020",
   "width": 675,
   "height": 1000
  },
  {
-  "name": "00211.jpg",
+  "name": "00217.jpg",
   "year": "2020",
   "width": 677,
   "height": 1000
  },
  {
-  "name": "00210.jpg",
+  "name": "00216.jpg",
   "year": "2020",
   "width": 670,
   "height": 1000
  },
  {
-  "name": "00209.jpg",
+  "name": "00215.jpg",
   "year": "2020",
   "width": 673,
   "height": 1000
  },
  {
-  "name": "00208.jpg",
+  "name": "00214.jpg",
   "year": "2020",
   "width": 661,
   "height": 1000
  },
  {
-  "name": "00207.jpg",
+  "name": "00213.jpg",
   "year": "2020",
   "width": 665,
   "height": 1000
  },
  {
-  "name": "00206.jpg",
+  "name": "00212.jpg",
   "year": "2020",
   "width": 679,
   "height": 1000
  },
  {
-  "name": "00205.jpg",
+  "name": "00211.jpg",
   "year": "2020",
   "width": 836,
   "height": 1000
  },
  {
-  "name": "00204.jpg",
+  "name": "00210.jpg",
   "year": "2020",
   "width": 792,
   "height": 1000,
@@ -1308,68 +1272,104 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00203.jpg",
+  "name": "00209.jpg",
   "year": "2020",
   "width": 797,
   "height": 1000
  },
  {
-  "name": "00202.jpg",
+  "name": "00208.jpg",
   "year": "2020",
   "width": 835,
   "height": 1000
  },
  {
-  "name": "00201.jpg",
+  "name": "00207.jpg",
   "year": "2020",
   "width": 774,
   "height": 1000
  },
  {
-  "name": "00200.jpg",
+  "name": "00206.jpg",
   "year": "2020",
   "width": 792,
   "height": 1000
  },
  {
-  "name": "00199.jpg",
+  "name": "00205.jpg",
   "year": "2020",
   "width": 1000,
   "height": 325
  },
  {
-  "name": "00198.jpg",
+  "name": "00204.jpg",
   "year": "2020",
   "width": 335,
   "height": 1000
  },
  {
-  "name": "00197.jpg",
+  "name": "00203.jpg",
   "year": "2020",
   "width": 326,
   "height": 1000
  },
  {
+  "name": "00202.jpg",
+  "year": "2019",
+  "width": 661,
+  "height": 1000
+ },
+ {
+  "name": "00201.jpg",
+  "year": "2019",
+  "width": 634,
+  "height": 1000
+ },
+ {
+  "name": "00200.jpg",
+  "year": "2019",
+  "width": 652,
+  "height": 1000
+ },
+ {
+  "name": "00199.jpg",
+  "year": "2019",
+  "width": 652,
+  "height": 1000
+ },
+ {
+  "name": "00198.jpg",
+  "year": "2019",
+  "width": 658,
+  "height": 1000
+ },
+ {
+  "name": "00197.jpg",
+  "year": "2019",
+  "width": 658,
+  "height": 1000
+ },
+ {
   "name": "00196.jpg",
-  "year": "2020",
+  "year": "2019",
   "width": 636,
   "height": 1000
  },
  {
   "name": "00195.jpg",
-  "year": "2020",
+  "year": "2019",
   "width": 633,
   "height": 1000
  },
  {
   "name": "00194.jpg",
-  "year": "2020",
+  "year": "2019",
   "width": 652,
   "height": 1000
  },
  {
   "name": "00193.jpg",
-  "year": "2020",
+  "year": "2019",
   "width": 707,
   "height": 1000
  },
@@ -1442,92 +1442,65 @@
  {
   "name": "00182.jpg",
   "year": "2019",
+  "width": 383,
+  "height": 1000
+ },
+ {
+  "name": "00181.jpg",
+  "year": "2018",
   "width": 1000,
   "height": 791
  },
  {
-  "name": "00181.jpg",
-  "year": "2019",
+  "name": "00180.jpg",
+  "year": "2018",
   "width": 1000,
   "height": 783
  },
  {
-  "name": "00180.jpg",
-  "year": "2019",
-  "width": 1000,
-  "height": 911,
-  "title": "Bamboos",
-  "size": "120 x 40 cm (x3)",
-  "medium": "Acrylic on canvas"
- },
- {
   "name": "00179.jpg",
   "year": "2018",
-  "width": 1000,
-  "height": 784
+  "width": 730,
+  "height": 1000
  },
  {
   "name": "00178.jpg",
   "year": "2018",
-  "width": 1000,
-  "height": 825
+  "width": 789,
+  "height": 1000
  },
  {
   "name": "00177.jpg",
   "year": "2018",
-  "width": 730,
+  "width": 790,
   "height": 1000
  },
  {
   "name": "00176.jpg",
   "year": "2018",
   "width": 1000,
-  "height": 786
- },
- {
-  "name": "00175.jpg",
-  "year": "2018",
-  "width": 864,
-  "height": 1000
- },
- {
-  "name": "00174.jpg",
-  "year": "2018",
-  "width": 789,
-  "height": 1000
- },
- {
-  "name": "00173.jpg",
-  "year": "2018",
-  "width": 790,
-  "height": 1000
- },
- {
-  "name": "00172.jpg",
-  "year": "2018",
-  "width": 1000,
   "height": 795
  },
  {
-  "name": "00171.jpg",
+  "name": "00175.jpg",
   "year": "2018",
   "width": 1000,
   "height": 772
  },
  {
-  "name": "00170.jpg",
+  "name": "00174.jpg",
   "year": "2018",
   "width": 776,
   "height": 1000
  },
  {
-  "name": "00169.jpg",
+  "name": "00173.jpg",
   "year": "2018",
   "width": 792,
   "height": 1000
  },
  {
-  "name": "00168.jpg",
+  "name": "00172.jpg",
   "year": "2018",
   "width": 727,
   "height": 1000,
@@ -1537,163 +1510,160 @@
   "home": 9
  },
  {
-  "name": "00167.jpg",
-  "year": "2018",
-  "width": 1000,
-  "height": 846
- },
- {
-  "name": "00166.jpg",
-  "year": "2018",
-  "width": 1000,
-  "height": 846
- },
- {
-  "name": "00165.jpg",
-  "year": "2018",
-  "width": 1000,
-  "height": 854
- },
- {
-  "name": "00164.jpg",
-  "year": "2018",
-  "width": 1000,
-  "height": 832
- },
- {
-  "name": "00163.jpg",
-  "year": "2018",
-  "width": 1000,
-  "height": 824
- },
- {
-  "name": "00162.jpg",
-  "year": "2018",
-  "width": 1000,
-  "height": 836
- },
- {
-  "name": "00161.jpg",
+  "name": "00171.jpg",
   "year": "2018",
   "width": 772,
   "height": 1000
  },
  {
-  "name": "00160.jpg",
+  "name": "00170.jpg",
+  "year": "2017",
+  "width": 1000,
+  "height": 911,
+  "title": "Bamboos",
+  "size": "120 x 40 cm (x3)",
+  "medium": "Acrylic on canvas"
+ },
+ {
+  "name": "00169.jpg",
+  "year": "2017",
+  "width": 1000,
+  "height": 784
+ },
+ {
+  "name": "00168.jpg",
+  "year": "2017",
+  "width": 1000,
+  "height": 825
+ },
+ {
+  "name": "00167.jpg",
+  "year": "2017",
+  "width": 1000,
+  "height": 786
+ },
+ {
+  "name": "00166.jpg",
+  "year": "2017",
+  "width": 864,
+  "height": 1000
+ },
+ {
+  "name": "00165.jpg",
   "year": "2017",
   "width": 506,
   "height": 1000
  },
  {
-  "name": "00159.jpg",
+  "name": "00164.jpg",
   "year": "2017",
   "width": 1000,
   "height": 653
  },
  {
-  "name": "00158.jpg",
+  "name": "00163.jpg",
   "year": "2017",
   "width": 502,
   "height": 1000
  },
  {
-  "name": "00157.jpg",
+  "name": "00162.jpg",
   "year": "2017",
   "width": 502,
   "height": 1000
  },
  {
-  "name": "00156.jpg",
+  "name": "00161.jpg",
   "year": "2017",
   "width": 705,
   "height": 1000
  },
  {
-  "name": "00155.jpg",
+  "name": "00160.jpg",
   "year": "2017",
   "width": 357,
   "height": 1000
  },
  {
-  "name": "00154.jpg",
+  "name": "00159.jpg",
   "year": "2017",
   "width": 360,
   "height": 1000
  },
  {
-  "name": "00153.jpg",
+  "name": "00158.jpg",
   "year": "2017",
   "width": 354,
   "height": 1000
  },
  {
-  "name": "00152.jpg",
+  "name": "00157.jpg",
   "year": "2017",
   "width": 344,
   "height": 1000
  },
  {
-  "name": "00151.jpg",
+  "name": "00156.jpg",
   "year": "2017",
   "width": 361,
   "height": 1000
  },
  {
-  "name": "00150.jpg",
+  "name": "00155.jpg",
   "year": "2017",
   "width": 1000,
   "height": 813
  },
  {
-  "name": "00149.jpg",
+  "name": "00154.jpg",
   "year": "2017",
   "width": 1000,
   "height": 445
  },
  {
-  "name": "00148.jpg",
+  "name": "00153.jpg",
   "year": "2017",
   "width": 1000,
   "height": 871
  },
  {
-  "name": "00147.jpg",
+  "name": "00152.jpg",
   "year": "2017",
   "width": 1000,
   "height": 882
  },
  {
-  "name": "00146.jpg",
+  "name": "00151.jpg",
   "year": "2017",
   "width": 1000,
   "height": 779
  },
  {
-  "name": "00145.jpg",
+  "name": "00150.jpg",
   "year": "2017",
   "width": 1000,
   "height": 766
  },
  {
-  "name": "00144.jpg",
+  "name": "00149.jpg",
   "year": "2017",
   "width": 1000,
   "height": 845
  },
  {
-  "name": "00143.jpg",
+  "name": "00148.jpg",
   "year": "2016",
   "width": 841,
   "height": 1000
  },
  {
-  "name": "00142.jpg",
+  "name": "00147.jpg",
   "year": "2016",
   "width": 873,
   "height": 1000
  },
  {
-  "name": "00141.jpg",
+  "name": "00146.jpg",
   "year": "2016",
   "width": 849,
   "height": 1000,
@@ -1701,7 +1671,7 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00140.jpg",
+  "name": "00145.jpg",
   "year": "2016",
   "width": 1000,
   "height": 870,
@@ -1709,13 +1679,13 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00139.jpg",
+  "name": "00144.jpg",
   "year": "2016",
   "width": 846,
   "height": 1000
  },
  {
-  "name": "00138.jpg",
+  "name": "00143.jpg",
   "year": "2016",
   "width": 1000,
   "height": 865,
@@ -1723,7 +1693,7 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00137.jpg",
+  "name": "00142.jpg",
   "year": "2016",
   "width": 854,
   "height": 1000,
@@ -1732,31 +1702,67 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00136.jpg",
+  "name": "00141.jpg",
   "year": "2016",
   "width": 829,
   "height": 1000
  },
  {
-  "name": "00135.jpg",
+  "name": "00140.jpg",
   "year": "2016",
   "width": 828,
   "height": 1000
  },
  {
-  "name": "00134.jpg",
+  "name": "00139.jpg",
   "year": "2016",
   "width": 892,
   "height": 1000
  },
  {
-  "name": "00133.jpg",
+  "name": "00138.jpg",
   "year": "2016",
   "width": 817,
   "height": 1000
  },
  {
+  "name": "00137.jpg",
+  "year": "2015",
+  "width": 1000,
+  "height": 846
+ },
+ {
+  "name": "00136.jpg",
+  "year": "2015",
+  "width": 1000,
+  "height": 846
+ },
+ {
+  "name": "00135.jpg",
+  "year": "2015",
+  "width": 1000,
+  "height": 854
+ },
+ {
+  "name": "00134.jpg",
+  "year": "2015",
+  "width": 1000,
+  "height": 832
+ },
+ {
+  "name": "00133.jpg",
+  "year": "2015",
+  "width": 1000,
+  "height": 824
+ },
+ {
   "name": "00132.jpg",
+  "year": "2015",
+  "width": 1000,
+  "height": 836
+ },
+ {
+  "name": "00131.jpg",
   "year": "2015",
   "width": 1000,
   "height": 529,
@@ -1765,33 +1771,27 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00131.jpg",
-  "year": "2015",
-  "width": 347,
-  "height": 1000
- },
- {
   "name": "00130.jpg",
   "year": "2015",
-  "width": 348,
+  "width": 347,
   "height": 1000
  },
  {
   "name": "00129.jpg",
   "year": "2015",
-  "width": 347,
+  "width": 348,
   "height": 1000
  },
  {
   "name": "00128.jpg",
   "year": "2015",
-  "width": 350,
+  "width": 347,
   "height": 1000
  },
  {
   "name": "00127.jpg",
   "year": "2015",
-  "width": 383,
+  "width": 350,
   "height": 1000
  },
  {
@@ -1858,64 +1858,52 @@
   "name": "00116.jpg",
   "year": "2014",
   "width": 1000,
-  "height": 730
- },
- {
-  "name": "00114.jpg",
-  "year": "2014",
-  "width": 1000,
   "height": 684
  },
  {
-  "name": "00113.jpg",
-  "year": "2014",
-  "width": 1000,
-  "height": 381
- },
- {
-  "name": "00112.jpg",
+  "name": "00115.jpg",
   "year": "2014",
   "width": 383,
   "height": 1000
  },
  {
-  "name": "00111.jpg",
+  "name": "00114.jpg",
   "year": "2014",
   "width": 1000,
   "height": 995
  },
  {
-  "name": "00110.jpg",
+  "name": "00113.jpg",
   "year": "2014",
   "width": 1000,
   "height": 998
  },
  {
-  "name": "00109.jpg",
+  "name": "00112.jpg",
   "year": "2014",
   "width": 1000,
   "height": 800
  },
  {
-  "name": "00108.jpg",
+  "name": "00111.jpg",
   "year": "2014",
   "width": 1000,
   "height": 741
  },
  {
-  "name": "00107.jpg",
+  "name": "00110.jpg",
   "year": "2014",
   "width": 1000,
   "height": 827
  },
  {
-  "name": "00106.jpg",
+  "name": "00109.jpg",
   "year": "2014",
   "width": 1000,
   "height": 869
  },
  {
-  "name": "00105.jpg",
+  "name": "00108.jpg",
   "year": "2014",
   "width": 997,
   "height": 1000,
@@ -1924,7 +1912,7 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00104.jpg",
+  "name": "00107.jpg",
   "year": "2014",
   "width": 802,
   "height": 1000,
@@ -1933,73 +1921,73 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00103.jpg",
+  "name": "00106.jpg",
   "year": "2014",
   "width": 789,
   "height": 1000
  },
  {
-  "name": "00102.jpg",
+  "name": "00105.jpg",
   "year": "2014",
   "width": 783,
   "height": 1000
  },
  {
-  "name": "00101.jpg",
+  "name": "00104.jpg",
   "year": "2014",
   "width": 1000,
   "height": 776
  },
  {
-  "name": "00100.jpg",
+  "name": "00103.jpg",
   "year": "2014",
   "width": 1000,
   "height": 751
  },
  {
-  "name": "00099.jpg",
+  "name": "00102.jpg",
   "year": "2014",
   "width": 1000,
   "height": 755
  },
  {
-  "name": "00098.jpg",
+  "name": "00101.jpg",
   "year": "2014",
   "width": 1000,
   "height": 760
  },
  {
-  "name": "00097.jpg",
+  "name": "00100.jpg",
   "year": "2014",
   "width": 1000,
   "height": 680
  },
  {
-  "name": "00096.jpg",
+  "name": "00099.jpg",
   "year": "2014",
   "width": 1000,
   "height": 696
  },
  {
-  "name": "00095.jpg",
+  "name": "00098.jpg",
   "year": "2014",
   "width": 1000,
   "height": 690
  },
  {
-  "name": "00094.jpg",
+  "name": "00097.jpg",
   "year": "2014",
   "width": 1000,
   "height": 693
  },
  {
-  "name": "00093.jpg",
+  "name": "00096.jpg",
   "year": "2014",
   "width": 975,
   "height": 1000
  },
  {
-  "name": "00115.jpg",
+  "name": "00095.jpg",
   "year": "2013",
   "width": 1000,
   "height": 995,
@@ -2008,7 +1996,13 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00092.jpg",
+  "name": "00094.jpg",
+  "year": "2013",
+  "width": 1000,
+  "height": 381
+ },
+ {
+  "name": "00093.jpg",
   "year": "2013",
   "width": 995,
   "height": 1000,
@@ -2018,7 +2012,7 @@
   "home": 10
  },
  {
-  "name": "00091.jpg",
+  "name": "00092.jpg",
   "year": "2013",
   "width": 1000,
   "height": 1000,
@@ -2027,7 +2021,7 @@
   "medium": "Acrylic on canvas"
  },
  {
-  "name": "00090.jpg",
+  "name": "00091.jpg",
   "year": "2013",
   "width": 1000,
   "height": 997,
@@ -2037,130 +2031,136 @@
   "home": 11
  },
  {
-  "name": "00089.jpg",
+  "name": "00090.jpg",
   "year": "2013",
   "width": 745,
   "height": 1000
  },
  {
-  "name": "00088.jpg",
+  "name": "00089.jpg",
   "year": "2013",
   "width": 1000,
   "height": 849
  },
  {
-  "name": "00087.jpg",
+  "name": "00088.jpg",
   "year": "2013",
   "width": 1000,
   "height": 848
  },
  {
-  "name": "00086.jpg",
+  "name": "00087.jpg",
   "year": "2013",
   "width": 382,
   "height": 1000
  },
  {
-  "name": "00085.jpg",
+  "name": "00086.jpg",
   "year": "2013",
   "width": 1000,
   "height": 817
  },
  {
-  "name": "00084.jpg",
+  "name": "00085.jpg",
   "year": "2013",
   "width": 1000,
   "height": 815
  },
  {
-  "name": "00083.jpg",
+  "name": "00084.jpg",
   "year": "2013",
   "width": 853,
   "height": 1000
  },
  {
-  "name": "00082.jpg",
+  "name": "00083.jpg",
   "year": "2013",
   "width": 851,
   "height": 1000
  },
  {
-  "name": "00081.jpg",
+  "name": "00082.jpg",
   "year": "2013",
   "width": 857,
   "height": 1000
  },
  {
-  "name": "00080.jpg",
+  "name": "00081.jpg",
   "year": "2013",
   "width": 844,
   "height": 1000
  },
  {
-  "name": "00079.jpg",
+  "name": "00080.jpg",
   "year": "2013",
   "width": 855,
   "height": 1000
  },
  {
-  "name": "00078.jpg",
+  "name": "00079.jpg",
   "year": "2013",
   "width": 825,
   "height": 1000
  },
  {
-  "name": "00077.jpg",
+  "name": "00078.jpg",
   "year": "2013",
   "width": 1000,
   "height": 836
  },
  {
-  "name": "00076.jpg",
+  "name": "00077.jpg",
   "year": "2013",
   "width": 854,
   "height": 1000
  },
  {
-  "name": "00075.jpg",
+  "name": "00076.jpg",
   "year": "2013",
   "width": 962,
   "height": 701
  },
  {
-  "name": "00074.jpg",
+  "name": "00075.jpg",
   "year": "2013",
   "width": 434,
   "height": 1000
  },
  {
-  "name": "00073.jpg",
+  "name": "00074.jpg",
   "year": "2013",
   "width": 867,
   "height": 1000
  },
  {
-  "name": "00072.jpg",
+  "name": "00073.jpg",
   "year": "2013",
   "width": 455,
   "height": 1000
  },
  {
-  "name": "00071.jpg",
+  "name": "00072.jpg",
   "year": "2013",
   "width": 445,
   "height": 1000
  },
  {
-  "name": "00070.jpg",
+  "name": "00071.jpg",
   "year": "2013",
   "width": 992,
   "height": 1000
  },
  {
-  "name": "00069.jpg",
+  "name": "00070.jpg",
   "year": "2013",
   "width": 998,
   "height": 1000
+ },
+ {
+  "name": "00069.jpg",
+  "year": "2013",
+  "width": 1000,
+  "height": 331
  },
  {
   "name": "00068.jpg",
@@ -2372,18 +2372,18 @@
   "name": "00035.jpg",
   "year": "2011",
   "width": 1000,
-  "height": 331
+  "height": 824
  },
  {
   "name": "00034.jpg",
   "year": "2011",
-  "width": 1000,
-  "height": 824
+  "width": 992,
+  "height": 1000
  },
  {
   "name": "00033.jpg",
   "year": "2011",
-  "width": 992,
+  "width": 331,
   "height": 1000
  },
  {
@@ -2400,42 +2400,36 @@
  },
  {
   "name": "00030.jpg",
-  "year": "2011",
-  "width": 331,
-  "height": 1000
- },
- {
-  "name": "00029.jpg",
   "year": "2010",
   "width": 880,
   "height": 688
  },
  {
-  "name": "00028.jpg",
+  "name": "00029.jpg",
   "year": "2010",
   "width": 1000,
   "height": 736
  },
  {
-  "name": "00027.jpg",
+  "name": "00028.jpg",
   "year": "2010",
   "width": 778,
   "height": 1000
  },
  {
-  "name": "00026.jpg",
+  "name": "00027.jpg",
   "year": "2009",
   "width": 803,
   "height": 1000
  },
  {
-  "name": "00025.jpg",
+  "name": "00026.jpg",
   "year": "2009",
   "width": 734,
   "height": 879
  },
  {
-  "name": "00024.jpg",
+  "name": "00025.jpg",
   "year": "2008",
   "width": 796,
   "height": 1000,
@@ -2445,13 +2439,13 @@
   "home": 13
  },
  {
-  "name": "00023.jpg",
+  "name": "00024.jpg",
   "year": "2008",
   "width": 1000,
   "height": 770
  },
  {
-  "name": "00022.jpg",
+  "name": "00023.jpg",
   "year": "2008",
   "width": 1000,
   "height": 809,
@@ -2460,7 +2454,7 @@
   "medium": "Oil on canvas"
  },
  {
-  "name": "00021.jpg",
+  "name": "00022.jpg",
   "year": "2008",
   "width": 1000,
   "height": 808,
@@ -2469,7 +2463,7 @@
   "home": 14
  },
  {
-  "name": "00020.jpg",
+  "name": "00021.jpg",
   "year": "2008",
   "width": 793,
   "height": 1000,
@@ -2478,64 +2472,70 @@
   "medium": "Oil on canvas"
  },
  {
-  "name": "00019.jpg",
+  "name": "00020.jpg",
   "year": "2008",
   "width": 809,
   "height": 1000
  },
  {
-  "name": "00018.jpg",
+  "name": "00019.jpg",
   "year": "2008",
   "width": 859,
   "height": 1000
  },
  {
-  "name": "00017.jpg",
+  "name": "00018.jpg",
   "year": "2008",
   "width": 854,
   "height": 1000
  },
  {
-  "name": "00016.jpg",
+  "name": "00017.jpg",
   "year": "2008",
   "width": 858,
   "height": 728
  },
  {
-  "name": "00015.jpg",
+  "name": "00016.jpg",
   "year": "2008",
   "width": 745,
   "height": 1000
  },
  {
-  "name": "00014.jpg",
+  "name": "00015.jpg",
   "year": "2008",
   "width": 712,
   "height": 966
  },
  {
-  "name": "00013.jpg",
+  "name": "00014.jpg",
   "year": "2008",
   "width": 691,
   "height": 946
  },
  {
-  "name": "00012.jpg",
+  "name": "00013.jpg",
   "year": "2008",
   "width": 746,
   "height": 986
  },
  {
-  "name": "00011.jpg",
+  "name": "00012.jpg",
   "year": "2008",
   "width": 702,
   "height": 948
  },
  {
-  "name": "00010.jpg",
+  "name": "00011.jpg",
   "year": "2008",
   "width": 703,
   "height": 933
+ },
+ {
+  "name": "00010.jpg",
+  "year": "2006",
+  "width": 1000,
+  "height": 730
  },
  {
   "name": "00009.jpg",
