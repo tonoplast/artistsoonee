@@ -29,7 +29,7 @@ function About() {
         <div className={AboutCSS.imageWrapper}>
           <img src={profileImage} alt={content.name} className={AboutCSS.image} />
         </div>
-        <div className={AboutCSS.textWrapper}>
+        <div className={AboutCSS.textWrapper} lang={lang === "kr" ? "ko" : "en"}>
           <div className={AboutCSS.headingRow}>
             <h1>{content.heading}</h1>
             <div

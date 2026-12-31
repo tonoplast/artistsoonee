@@ -43,14 +43,14 @@ function Articles() {
       <Header />
       
       <main className={ArticlesCSS.content}>
-        <div className={ArticlesCSS.header}>
-          <h1 className={ArticlesCSS.title}>Articles & Press</h1>
+        <div>
+          <h1>Articles & Press</h1>
           <p className={ArticlesCSS.subtitle}>
             Discover articles, interviews, reviews, and press coverage about SooNee's artistic journey and exhibitions.
           </p>
         </div>
 
-        <div className={ArticlesCSS.filters}>
+        <div>
           <div className={ArticlesCSS.filterButtons}>
             {categories.map(category => (
               <button
@@ -66,7 +66,7 @@ function Articles() {
           </div>
         </div>
 
-        <div className={ArticlesCSS.articlesGrid}>
+        <div>
           {filteredArticles.length > 0 ? (
             filteredArticles.map((article) => (
               <PDFViewer

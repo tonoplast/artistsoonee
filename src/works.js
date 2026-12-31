@@ -8,7 +8,7 @@ export const galleryWorks = works.map((work) => ({
   ...work,
   src: fullImages(`./${work.name}`),
   thumb: thumbnails(`./${work.name}`),
-  alt: `Painting by SooNee, ${work.year}`,
+  alt: `Painting by SooNee, ${work.year}, no. ${parseInt(work.name, 10)}`,
 }));
 
 export const homeWorks = galleryWorks

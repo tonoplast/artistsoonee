@@ -26,6 +26,7 @@ npm run build    # production build in build/
 
 | What | Where |
 | --- | --- |
+| Page title and description for search engines and shared links | `public/index.html` |
 | Site title, home introduction and awards, footer, email, catalogue link, articles | `src/Data.js` |
 | Logo, traced from SooNee's signature | `src/assets/others/logo.svg` |
 | Biography and CV, English and Korean | `src/content/artistCV.js` |
@@ -46,7 +47,7 @@ The full-size images are kept outside this repository, in `E:/Work_Korea/Mom/Mas
 uv run src/update_website.py
 ```
 
-This writes smaller images (up to 1000 px), thumbnails (up to 560 px) and `src/content/works.json`. Do not edit those by hand, because the next run replaces them. The script never changes the Master folder. If a row has a mistake, it lists the problem and changes nothing.
+This writes smaller images (up to 1000 px), thumbnails (up to 560 px) and `src/content/works.json`. Do not edit those by hand, because the next run replaces them. The script never changes the Master folder. If a row has a mistake or an image cannot be read, it reports the problem and changes nothing.
 
 ## Copyright and license
 

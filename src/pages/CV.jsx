@@ -68,7 +68,7 @@ function CV() {
   };
 
   return (
-    <div className={CVCSS.page}>
+    <div className={CVCSS.page} lang={lang === "kr" ? "ko" : "en"}>
       <div className={CVCSS.toolbar}>
         <Link to="/about" className={CVCSS.backLink}>
           &larr; {lang === "kr" ? "소개 페이지로 돌아가기" : "Back to About"}

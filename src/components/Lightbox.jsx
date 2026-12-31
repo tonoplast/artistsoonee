@@ -9,6 +9,8 @@ function Lightbox({ works, index, onChange, onClose }) {
   const touchStart = useRef(null);
   const work = works[index];
 
+  // Closing the dialog itself returns keyboard focus to the painting that opened it.
+  const close = () => dialogRef.current.close();
   const step = (by) => onChange((index + by + works.length) % works.length);
 
   useEffect(() => {
@@ -61,18 +63,13 @@ function Lightbox({ works, index, onChange, onClose }) {
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
       onClick={(event) => {
-        if (event.target === event.currentTarget) onClose();
+        if (event.target === event.currentTarget) close();
       }}
     >
       <figure className={LightboxCSS.figure}>
         <img key={work.name} src={work.src} alt={work.title || work.alt} draggable="false" />
         <figcaption aria-live="polite">
-          {work.title && (
-            <strong>
-              {work.title}
-              {work.year && `, ${work.year}`}
-            </strong>
-          )}
+          <strong>{[work.title, work.year].filter(Boolean).join(", ")}</strong>
           {work.size && <span>{work.size}</span>}
           {work.medium && <span>{work.medium}</span>}
           <small>
@@ -86,7 +83,7 @@ function Lightbox({ works, index, onChange, onClose }) {
       <button className={LightboxCSS.next} onClick={() => step(1)} aria-label="Next painting">
         ›
       </button>
-      <button className={LightboxCSS.close} onClick={onClose} aria-label="Close">
+      <button className={LightboxCSS.close} onClick={close} aria-label="Close">
         ×
       </button>
     </dialog>

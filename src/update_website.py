@@ -11,9 +11,12 @@ The files in the Master folder are only read, never changed.
 """
 
 import json
+import shutil
 import sys
 from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from openpyxl import load_workbook
 from PIL import Image, ImageOps
@@ -24,6 +27,10 @@ SRC = Path(__file__).resolve().parent
 GALLERY = SRC / "assets" / "images_gallery"
 THUMBS = SRC / "assets" / "images_gallery_thumbs"
 WORKS = SRC / "content" / "works.json"
+COLUMNS = {
+    "No.", "Year", "English title", "Korean title", "Size", "Medium", "On website",
+    "Details checked", "File in Master", "Home page", "Crop %",
+}
 
 FULL_MAX = (1000, 1000)
 THUMB_MAX = (560, 560)
@@ -65,6 +72,8 @@ def read_rows():
     """Return the spreadsheet rows as dictionaries of text, keyed by column heading."""
     sheet = load_workbook(SPREADSHEET, read_only=True, data_only=True)["Paintings"]
     headings, *rows = sheet.iter_rows(values_only=True)
+    if missing := COLUMNS - set(headings):
+        sys.exit(f"Nothing was changed. Missing columns: {', '.join(sorted(missing))}")
     return [
         {h: "" if v is None else str(v).strip() for h, v in zip(headings, row)}
         for row in rows
@@ -78,12 +87,13 @@ def find_problems(rows):
     home_seen = set()
     for row in rows:
         label = f'No. {row["No."] or "missing"} ({row["File in Master"] or "no file"})'
-        if not row["No."].isdigit():
+        if not row["No."].isdecimal():
             problems.append(f"{label}: needs a whole number in No.")
-        elif row["No."] in seen:
-            problems.append(f"{label}: this No. is used twice")
-        seen.add(row["No."])
-        if not (row["Year"].isdigit() and len(row["Year"]) == 4):
+        else:
+            if int(row["No."]) in seen:
+                problems.append(f"{label}: this No. is used twice")
+            seen.add(int(row["No."]))
+        if not (row["Year"].isdecimal() and len(row["Year"]) == 4):
             problems.append(f"{label}: needs a four-digit year")
         if not row["File in Master"] or not (MASTER / row["File in Master"]).is_file():
             problems.append(f"{label}: file not found in the Master folder")
@@ -96,20 +106,21 @@ def find_problems(rows):
             problems.append(f"{label}: Crop % should be four numbers from 0 to 40, such as 1, 0.4, 2, 0.4")
         home = row["Home page"]
         if home:
-            if not home.isdigit() or home in home_seen:
-                problems.append(f"{label}: Home page should be a whole number used only once")
+            if not home.isdecimal() or int(home) < 1 or int(home) in home_seen:
+                problems.append(f"{label}: Home page should be a number from 1, used only once")
+            else:
+                home_seen.add(int(home))
             if row["On website"].lower() != "yes":
                 problems.append(f"{label}: is on the home page, so On website should be yes")
-            home_seen.add(home)
-    if not home_seen:
-        problems.append("No row has a number in Home page")
+    if 1 not in home_seen:
+        problems.append("No row has 1 in Home page, which is the large first image")
     return problems
 
 
-def export_work(row):
+def export_work(row, gallery, thumbs):
     name = f'{int(row["No."]):05d}.jpg'
     width, height = export_image(
-        MASTER / row["File in Master"], GALLERY / name, THUMBS / name, parse_crop(row["Crop %"])
+        MASTER / row["File in Master"], gallery / name, thumbs / name, parse_crop(row["Crop %"])
     )
     work = {"name": name, "year": row["Year"], "width": width, "height": height}
     if row["Details checked"].lower() == "yes":
@@ -131,8 +142,15 @@ def main():
     if problems:
         sys.exit("Nothing was changed. Please fix the spreadsheet:\n" + "\n".join(problems))
 
-    with ProcessPoolExecutor(6) as pool:
-        works = list(pool.map(export_work, chosen))
+    # Everything is made in a temporary folder first, so a failure changes nothing.
+    with TemporaryDirectory() as folder:
+        gallery, thumbs = Path(folder, "gallery"), Path(folder, "thumbs")
+        gallery.mkdir()
+        thumbs.mkdir()
+        with ProcessPoolExecutor(6) as pool:
+            works = list(pool.map(partial(export_work, gallery=gallery, thumbs=thumbs), chosen))
+        shutil.copytree(gallery, GALLERY, dirs_exist_ok=True)
+        shutil.copytree(thumbs, THUMBS, dirs_exist_ok=True)
     works.sort(key=lambda work: (work["year"], work["name"]), reverse=True)
     WORKS.write_text(json.dumps(works, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 

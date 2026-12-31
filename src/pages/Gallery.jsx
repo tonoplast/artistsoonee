@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import Lightbox from "../components/Lightbox";
@@ -29,13 +29,50 @@ function Gallery() {
     return () => observer.disconnect();
   }, []);
 
-  // On phones the timeline scrolls sideways, so keep the active year in view.
+  // The timeline scrolls sideways on phones and down on short screens, so keep
+  // the active year in view.
   useEffect(() => {
     const timeline = timelineRef.current;
     const link = timeline.querySelector("[aria-current]");
     timeline.scrollLeft =
       link.offsetLeft - (timeline.clientWidth - link.offsetWidth) / 2;
+    timeline.scrollTop =
+      link.offsetTop - (timeline.clientHeight - link.offsetHeight) / 2;
   }, [activeYear]);
+
+  // Built once, because it holds every painting and never changes.
+  const sections = useMemo(
+    () =>
+      years.map((year) => (
+        <section key={year} id={`y${year}`} data-year={year}>
+          <h2>{year}</h2>
+          <div className={GalleryCSS.rows}>
+            {galleryWorks.map(
+              (work, index) =>
+                work.year === year && (
+                  <button
+                    key={work.name}
+                    style={{ "--ratio": work.width / work.height }}
+                    onClick={() => setOpenIndex(index)}
+                    aria-label={`View ${work.title || work.alt}`}
+                  >
+                    <img
+                      src={work.thumb}
+                      alt=""
+                      width={work.width}
+                      height={work.height}
+                      loading="lazy"
+                      decoding="async"
+                      draggable="false"
+                    />
+                  </button>
+                )
+            )}
+          </div>
+        </section>
+      )),
+    []
+  );
 
   return (
     <>
@@ -56,34 +93,7 @@ function Gallery() {
           </nav>
 
           <div ref={worksRef}>
-            {years.map((year) => (
-              <section key={year} id={`y${year}`} data-year={year}>
-                <h2>{year}</h2>
-                <div className={GalleryCSS.rows}>
-                  {galleryWorks.map(
-                    (work, index) =>
-                      work.year === year && (
-                        <button
-                          key={work.name}
-                          style={{ "--ratio": work.width / work.height }}
-                          onClick={() => setOpenIndex(index)}
-                          aria-label={`View ${work.title || work.alt}`}
-                        >
-                          <img
-                            src={work.thumb}
-                            alt=""
-                            width={work.width}
-                            height={work.height}
-                            loading="lazy"
-                            decoding="async"
-                            draggable="false"
-                          />
-                        </button>
-                      )
-                  )}
-                </div>
-              </section>
-            ))}
+            {sections}
           </div>
         </div>
       </main>

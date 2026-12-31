@@ -47,7 +47,7 @@ function Home() {
             {selected.map((work, index) => (
               <button key={work.name} onClick={() => setOpenIndex(index + 1)}>
                 <img
-                  src={work.src}
+                  src={work.thumb}
                   alt={work.title ? "" : work.alt}
                   loading="lazy"
                   draggable="false"

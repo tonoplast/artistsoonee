@@ -99,7 +99,7 @@ const artistCV = {
 
 - 2019: *Salon des Indépendants*, Grand Palais, Paris, France
 - 2019: AIAM Independent Drawing Exhibition, Carrousel du Louvre, Paris, France
-- 2022: *Projet de l'Esprit Nouveau à Travels*, AIAM Gallery, IFA, Brussels, Belgium
+- 2022: *Projet de l'Esprit Nouveau*, AIAM Gallery, Institut Français des Arts (IFA), Brussels, Belgium
 - 2022: AIAM–ADAGP Global Members Exhibition, Gallery Iaon
 - 2023: *Salon des Indépendants*, Grand Palais Éphémère, Paris, France
 - 2023: AIAM–ADAGP Global Members Exhibition, Gallery Iaon
@@ -133,7 +133,7 @@ const artistCV = {
 
 ## Permanent Collection
 
-- **2024.03**: *Attestation d'une Collection Permanente*. Five works, including one of So Ji-sub, acquired for the permanent collection of AIAM Gallery, IFA, Brussels, Belgium.
+- **2024.03**: *Attestation d'une Collection Permanente*. Five works, including her portrait of So Ji-sub, acquired for the permanent collection of AIAM Gallery, IFA, Brussels, Belgium.
 
 ## Recognition & Membership
 
@@ -200,7 +200,7 @@ const artistCV = {
 | 2006 | 중앙교회 쉴만한 카페갤러리 |
 | 2007 | 광성교회 올리브향기 갤러리 (2회: 6월, 12월) |
 | 2009 | 청원미술관 초대작가전 |
-| 2011.03.30 | 서울미술관 |
+| 2011.03.30 | 서울시립미술관 |
 | 2013.01.31 | 청원미술관 |
 | 2014.01.15 | 마포평생학습관 갤러리 |
 | 2017.05.16 | 갤러리 미쉘 |
@@ -246,7 +246,7 @@ const artistCV = {
 
 - 2019: Salon des Indépendants (Grand Palais, Paris, France)
 - 2019: AIAM 앙데팡당 드로잉전 (Carrousel du Louvre, Paris, France)
-- 2022: Projet de l'Esprit Nouveau à Travels, AIAM Gallery (IFA, 브뤼셀, 벨기에)
+- 2022: Projet de l'Esprit Nouveau, AIAM Gallery (Institut Français des Arts, IFA, 브뤼셀, 벨기에)
 - 2022: AIAM–ADAGP 글로벌 연합회원전 (Gallery Iaon)
 - 2023: Salon des Indépendants (Grand Palais Éphémère, Paris, France)
 - 2023: AIAM–ADAGP 글로벌 연합회원전 (Gallery Iaon)
@@ -280,7 +280,7 @@ const artistCV = {
 
 ## 영구 소장
 
-- **2024.03**: *Attestation d'une Collection Permanente*. 작품 5점(소지섭 작품 포함)이 벨기에 AIAM Gallery IFA 브뤼셀 미술관에 영구 소장됨.
+- **2024.03**: *Attestation d'une Collection Permanente*. 작품 5점(소지섭 초상화 포함)이 벨기에 AIAM Gallery IFA 브뤼셀 미술관에 영구 소장됨.
 
 ## 회원 및 등재
 
