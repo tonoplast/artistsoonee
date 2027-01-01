@@ -10,7 +10,7 @@ Live site: [artistsoonee.vercel.app](https://artistsoonee.vercel.app)
 - **Gallery**: works from 2006 onwards, with a year timeline and full-screen viewer
 - **About**: biography and career history in English and Korean
 - **CV**: printable CV in both languages, with PDF download
-- **Articles**: press coverage, essays and catalogues
+- **Media**: video, press coverage, essays and catalogues
 
 ## Running locally
 
@@ -27,7 +27,7 @@ npm run build    # production build in build/
 | What | Where |
 | --- | --- |
 | Page title and description for search engines and shared links | `public/index.html` |
-| Site title, home introduction and awards, footer, email, catalogue link, articles | `src/Data.js` |
+| Site title, home introduction and awards, footer, email, catalogue link, video, articles | `src/Data.js` |
 | Logo, traced from SooNee's signature | `src/assets/others/logo.svg` |
 | Biography and CV, English and Korean | `src/content/artistCV.js` |
 | Article PDFs | `src/assets/articles/` |

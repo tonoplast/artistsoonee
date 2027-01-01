@@ -9,7 +9,7 @@ const pages = [
   ["/", "Home"],
   ["/gallery", "Gallery"],
   ["/about", "About"],
-  ["/articles", "Articles"],
+  ["/media", "Media"],
 ];
 
 function Header() {

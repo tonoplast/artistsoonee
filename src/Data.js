@@ -16,6 +16,15 @@ const Data = {
 
   CatalogueUrl: "https://online.flipbuilder.com/crart1004/sgal/",
 
+  // Shown at the top of the Media page. The id is the last part of the YouTube link.
+  Video: {
+    youtubeId: "Tqqkm54Xvyg",
+    title: "My mum became an artist in her fifties",
+    description: "SooNee started painting seriously in her fifties, with no formal training and no contacts in the art world.",
+    credit: "@tonoplast",
+    creditUrl: "https://www.youtube.com/@tonoplast",
+  },
+
   // Articles and Press Coverage
   Articles: [
     {
@@ -26,25 +35,15 @@ const Data = {
       externalUrl: "https://online.flipbuilder.com/crart1004/sgal/"
     },
     {
-      title: "Fondation Taylor Registration: Critical Essay - English Version",
-      description: "Official critical essay for SooNee's registration with the prestigious Fondation Taylor in France. This English version contains the comprehensive artistic evaluation required for her lifetime membership application, prepared by AIAM Association under Pierre Coureux's direction.",
+      title: "Fondation Taylor Registration: Critical Essay",
+      description: "Official critical essay for SooNee's registration with the Fondation Taylor in France, prepared by the AIAM Association under Pierre Coureux's direction for her lifetime membership application. Available in English, French and Korean.",
       category: "catalog",
       date: "2025-07-11",
-      pdfUrl: "Portrait d (Eng).pdf"
-    },
-    {
-      title: "Fondation Taylor : Essai Critique - Version Française",
-      description: "Essai critique officiel pour l'enregistrement de SooNee auprès de la prestigieuse Fondation Taylor en France. Cette version française contient l'évaluation artistique complète requise pour sa candidature de membre à vie, préparée par l'Association AIAM sous la direction de Pierre Coureux.",
-      category: "catalog",
-      date: "2025-07-11",
-      pdfUrl: "Portrait d (Fr).pdf"
-    },
-    {
-      title: "Fondation Taylor 등재: 비평문 - 한국어 버전",
-      description: "프랑스의 명문 Fondation Taylor 등재를 위한 공식 비평문입니다. 이 한국어 버전은 AIAM 협회에서 Pierre Coureux 회장님의 지도 하에 준비한 종신회원 신청에 필요한 종합적인 예술 평가를 담고 있습니다.",
-      category: "catalog",
-      date: "2025-07-11",
-      pdfUrl: "Portrait d (Kr).pdf"
+      pdfs: [
+        { language: "English", file: "Portrait d (Eng).pdf" },
+        { language: "Français", file: "Portrait d (Fr).pdf" },
+        { language: "한국어", file: "Portrait d (Kr).pdf" },
+      ]
     },
     {
       title: "이순희 작가, 제140회 앙데팡당에서 대중인기상 수상",

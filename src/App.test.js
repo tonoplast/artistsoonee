@@ -39,7 +39,8 @@ test.each([
   ["/home", "SooNee"],
   ["/gallery", "Gallery"],
   ["/about", "About the artist"],
-  ["/articles", "Articles & Press"],
+  ["/media", "Media & Press"],
+  ["/articles", "Media & Press"],
   ["/cv", "Lee Soon Hee"],
   ["/upload", "Page Not Found"],
 ])("%s renders its page", (path, heading) => {

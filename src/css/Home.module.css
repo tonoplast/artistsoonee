@@ -138,6 +138,30 @@
   color: var(--coffee);
 }
 
+/* Sticky rather than fixed, so it stops above the footer instead of covering it. */
+.watch {
+  position: sticky;
+  bottom: 24px;
+  z-index: 20;
+  display: flex;
+  width: max-content;
+  margin-left: auto;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 20px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: var(--paper);
+  box-shadow: 0 4px 16px rgba(60, 40, 20, 0.2);
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.watch:hover {
+  background: var(--paper-deep);
+}
+
 @media (max-width: 760px) {
   .main {
     padding: 8px 18px 48px;

@@ -21,7 +21,7 @@ Place your PDF files in this folder with descriptive names. The files referenced
 
 1. Upload your PDF file to this folder
 2. Update the `Articles` array in `src/Data.js` with the new article information
-3. Make sure the `pdfUrl` matches the filename in this folder
+3. List each PDF under `pdfs` with its `language` and `file`, where `file` matches the filename in this folder
 
 ## File Naming Convention
 
