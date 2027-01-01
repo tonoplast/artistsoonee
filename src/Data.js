@@ -14,7 +14,24 @@ const Data = {
     { year: "2019", name: "Prix du Public" },
   ],
 
-  CatalogueUrl: "https://online.flipbuilder.com/crart1004/sgal/",
+  // The sideways shelf on the home page, first item on the left. Each flipbook has a picture of
+  // every page at files/thumb/<page>.jpg, and #p=<page> on a link opens that page.
+  Publications: [
+    {
+      title: "Light Beyond Silence",
+      description: "The new catalogue brings together twenty years of SooNee's work, from 2006 to 2026.",
+      image: "https://online.flipbuilder.com/crart1004/sgal/files/thumb/1.jpg",
+      url: "https://online.flipbuilder.com/crart1004/sgal/",
+      linkText: "Read the catalogue",
+    },
+    {
+      title: "전시가이드, January 2027",
+      description: "A four-page feature on SooNee and her “Her” series in the Korean art monthly. In Korean.",
+      image: "https://online.flipbuilder.com/crart1004/ewxt/files/thumb/20.jpg",
+      url: "https://online.flipbuilder.com/crart1004/ewxt/#p=20",
+      linkText: "Read the feature",
+    },
+  ],
 
   // Shown at the top of the Media page. The id is the last part of the YouTube link.
   Video: {
@@ -27,6 +44,14 @@ const Data = {
 
   // Articles and Press Coverage
   Articles: [
+    {
+      title: "커피로 그려낸 내면의 초상, 「Her」에 담긴 예술적 사유",
+      description: "A four-page feature on SooNee in the January 2027 issue (vol. 248) of the Korean art monthly 전시가이드 (Exhibition Guide). Editor-in-chief Lee Moon-ja (이문자) writes about the “Her” series and SooNee's use of hanji, ink and coffee. In Korean, on printed pages 18 to 21. The link opens the magazine at the feature.",
+      category: "press",
+      date: "2027-01-01",
+      // #p= is the flipbook's own page count, which is two ahead of the printed numbers.
+      externalUrl: "https://online.flipbuilder.com/crart1004/ewxt/#p=20"
+    },
     {
       title: "Light Beyond Silence: Catalogue Raisonné (2006–2026)",
       description: "Twenty years of SooNee's work in one 72-page catalogue: the “Her” series on hanji with ink, coffee and acrylic, a critique by Pierre Coureux (Président, Amitiés Internationales André Malraux), the artist's statement and full profile. Published 30 September 2026 (ISBN 979-11-221605-0-5). Read the full flipbook online.",

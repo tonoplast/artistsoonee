@@ -60,23 +60,22 @@ function Home() {
           </div>
         </section>
 
-        <section className={HomeCSS.catalogue}>
-          <img src={`${data.CatalogueUrl}files/thumb/1.jpg`} alt="" loading="lazy" />
-          <div>
-            <h2>Light Beyond Silence</h2>
-            <p>
-              The new catalogue brings together twenty years of SooNee's work,
-              from 2006 to 2026.
-            </p>
-            <a
-              href={data.CatalogueUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="button"
-            >
-              Read it online
-            </a>
-          </div>
+        <section>
+          <h2>In print</h2>
+          <ul className={HomeCSS.shelf}>
+            {data.Publications.map(({ title, description, image, url, linkText }) => (
+              <li key={url}>
+                <img src={image} alt="" loading="lazy" />
+                <div>
+                  <h3>{title}</h3>
+                  <p>{description}</p>
+                  <a href={url} target="_blank" rel="noopener noreferrer" className="button">
+                    {linkText}
+                  </a>
+                </div>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section>

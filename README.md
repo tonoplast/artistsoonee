@@ -27,7 +27,7 @@ npm run build    # production build in build/
 | What | Where |
 | --- | --- |
 | Page title and description for search engines and shared links | `public/index.html` |
-| Site title, home introduction and awards, footer, email, catalogue link, video, articles | `src/Data.js` |
+| Site title, home introduction and awards, footer, email, publications shelf, video, articles | `src/Data.js` |
 | Logo, traced from SooNee's signature | `src/assets/others/logo.svg` |
 | Biography and CV, English and Korean | `src/content/artistCV.js` |
 | Article PDFs | `src/assets/articles/` |
