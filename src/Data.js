@@ -14,6 +14,15 @@ const Data = {
     { year: "2019", name: "Prix du Public" },
   ],
 
+  // Shown near the top of the home page until the end time, then hidden automatically.
+  Exhibition: {
+    title: "19th Good Morning 2027 (새아침展)",
+    description: "SooNee is taking part in this group exhibition of new work.",
+    dates: "13 to 18 January 2027. Opening on Friday 15 January at 4 pm.",
+    venue: "Maru Art Center (마루아트센터), B1 Special Hall, 35-4 Insadong-gil, Jongno-gu, Seoul",
+    end: "2027-01-19T00:00:00+09:00",
+  },
+
   // The sideways shelf on the home page, first item on the left. Each flipbook has a picture of
   // every page at files/thumb/<page>.jpg, and #p=<page> on a link opens that page.
   Publications: [

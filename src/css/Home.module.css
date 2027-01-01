@@ -71,6 +71,15 @@
   color: var(--coffee);
 }
 
+.exhibition {
+  padding-left: 28px;
+  border-left: 3px solid var(--gold);
+}
+
+.main .exhibition h2 {
+  margin-bottom: 8px;
+}
+
 .works {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));

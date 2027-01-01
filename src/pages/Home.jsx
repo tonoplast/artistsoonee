@@ -42,6 +42,15 @@ function Home() {
           </div>
         </section>
 
+        {new Date() < new Date(data.Exhibition.end) && (
+          <section className={HomeCSS.exhibition}>
+            <h2>Exhibition: {data.Exhibition.title}</h2>
+            <p>{data.Exhibition.description}</p>
+            <p>{data.Exhibition.dates}</p>
+            <p>{data.Exhibition.venue}</p>
+          </section>
+        )}
+
         <section>
           <h2>Selected works</h2>
           <div className={HomeCSS.works}>
