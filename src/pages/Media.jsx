@@ -2,10 +2,10 @@ import React, { useState, useEffect } from 'react';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import PDFViewer from '../components/PDFViewer';
-import ArticlesCSS from '../css/Articles.module.css';
+import MediaCSS from '../css/Media.module.css';
 import data from '../Data';
 
-function Articles() {
+function Media() {
   const sortedArticles = [...data.Articles].sort(
     (a, b) => new Date(b.date) - new Date(a.date)
   );
@@ -28,7 +28,7 @@ function Articles() {
 
   const getCategoryDisplayName = (category) => {
     const categoryNames = {
-      'all': 'All Articles',
+      'all': 'All',
       'press': 'Press Coverage',
       'interview': 'Interviews',
       'review': 'Reviews',
@@ -42,21 +42,42 @@ function Articles() {
     <>
       <Header />
       
-      <main className={ArticlesCSS.content}>
+      <main className={MediaCSS.content}>
         <div>
-          <h1>Articles & Press</h1>
-          <p className={ArticlesCSS.subtitle}>
-            Discover articles, interviews, reviews, and press coverage about SooNee's artistic journey and exhibitions.
+          <h1>Media & Press</h1>
+          <p className={MediaCSS.subtitle}>
+            Video, press coverage, essays and catalogues about SooNee's work and exhibitions.
           </p>
         </div>
 
+        <section className={MediaCSS.video}>
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${data.Video.youtubeId}`}
+            title={data.Video.title}
+            loading="lazy"
+            allow="encrypted-media; fullscreen; picture-in-picture"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+          <div>
+            <h2>{data.Video.title}</h2>
+            <p>{data.Video.description}</p>
+            <p>
+              A short film by{" "}
+              <a href={data.Video.creditUrl} target="_blank" rel="noopener noreferrer">
+                {data.Video.credit}
+              </a>
+            </p>
+          </div>
+        </section>
+
         <div>
-          <div className={ArticlesCSS.filterButtons}>
+          <div className={MediaCSS.filterButtons}>
             {categories.map(category => (
               <button
                 key={category}
-                className={`${ArticlesCSS.filterButton} ${
-                  selectedCategory === category ? ArticlesCSS.activeFilter : ''
+                className={`${MediaCSS.filterButton} ${
+                  selectedCategory === category ? MediaCSS.activeFilter : ''
                 }`}
                 onClick={() => setSelectedCategory(category)}
               >
@@ -71,7 +92,7 @@ function Articles() {
             filteredArticles.map((article) => (
               <PDFViewer
                 key={article.title}
-                pdfUrl={article.pdfUrl}
+                pdfs={article.pdfs}
                 externalUrl={article.externalUrl}
                 title={article.title}
                 description={article.description}
@@ -80,7 +101,7 @@ function Articles() {
               />
             ))
           ) : (
-            <div className={ArticlesCSS.noResults}>
+            <div className={MediaCSS.noResults}>
               <p>No articles found in this category.</p>
             </div>
           )}
@@ -92,4 +113,4 @@ function Articles() {
   );
 }
 
-export default Articles;
+export default Media;

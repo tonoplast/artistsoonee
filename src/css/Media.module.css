@@ -9,6 +9,26 @@
   color: var(--coffee);
 }
 
+.video {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+
+/* The video is a vertical YouTube Short. */
+.video iframe {
+  flex: none;
+  width: 300px;
+  max-width: 100%;
+  aspect-ratio: 9 / 16;
+  border: 0;
+}
+
+.video p {
+  margin-top: 12px;
+}
+
 .filterButtons {
   display: flex;
   flex-wrap: wrap;
@@ -38,5 +58,11 @@
 @media (max-width: 760px) {
   .content {
     padding: 8px 18px 48px;
+  }
+
+  .video {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
   }
 }

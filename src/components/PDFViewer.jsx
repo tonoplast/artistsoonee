@@ -1,65 +1,22 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { FaDownload, FaEye, FaTimes, FaExternalLinkAlt } from 'react-icons/fa';
 import PDFViewerCSS from '../css/PDFViewer.module.css';
 
-const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) => {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [pdfFile, setPdfFile] = useState(null);
-  const [isLoading, setIsLoading] = useState(false);
+const PDFViewer = ({ pdfs, externalUrl, title, description, category, date }) => {
+  const [openPdf, setOpenPdf] = useState(null);
 
-  // Load PDF file dynamically
-  useEffect(() => {
-    const loadPdfFile = async () => {
-      try {
-        setIsLoading(true);
-        // Extract filename from pdfUrl
-        const filename = pdfUrl.split('/').pop();
-        const pdfModule = await import(`../assets/articles/${filename}`);
-        setPdfFile(pdfModule.default);
-      } catch (error) {
-        console.error('Error loading PDF:', error);
-        setPdfFile(null);
-      } finally {
-        setIsLoading(false);
-      }
-    };
-
-    if (pdfUrl) {
-      loadPdfFile();
-    } else {
-      setPdfFile(null);
-    }
-  }, [pdfUrl]);
-
-  const handleDownload = () => {
-    if (pdfFile) {
-      const link = document.createElement('a');
-      link.href = pdfFile;
-      link.download = title.replace(/\s+/g, '_') + '.pdf';
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-    } else {
-      alert('PDF file not found. Please check if the file exists.');
+  const openModal = async ({ language, file }) => {
+    try {
+      const pdfModule = await import(`../assets/articles/${file}`);
+      setOpenPdf({ language, url: pdfModule.default });
+    } catch (error) {
+      console.error('Error loading PDF:', error);
+      alert('The PDF could not be loaded. Please try again.');
     }
   };
 
-  const openModal = () => {
-    setIsModalOpen(true);
-  };
-
-  const closeModal = () => {
-    setIsModalOpen(false);
-  };
-
-  if (isLoading) {
-    return (
-      <div className={PDFViewerCSS.articleCard}>
-        <div className={PDFViewerCSS.loading}>Loading PDF...</div>
-      </div>
-    );
-  }
+  const closeModal = () => setOpenPdf(null);
 
   return (
     <div className={PDFViewerCSS.articleCard}>
@@ -81,62 +38,37 @@ const PDFViewer = ({ pdfUrl, externalUrl, title, description, category, date }) 
             <FaExternalLinkAlt /> Read Article
           </a>
         ) : (
-          <>
-            <button
-              className="button"
-              onClick={openModal}
-            >
-              <FaEye /> View
+          pdfs.map((pdf) => (
+            <button key={pdf.file} className="button" onClick={() => openModal(pdf)}>
+              <FaEye /> {pdf.language}
             </button>
-            <button
-              className="button buttonQuiet"
-              onClick={handleDownload}
-            >
-              <FaDownload /> Download
-            </button>
-          </>
+          ))
         )}
       </div>
 
       {/* Modal for PDF viewing - rendered outside container */}
-      {isModalOpen && createPortal(
+      {openPdf && createPortal(
         <div className={PDFViewerCSS.modalOverlay} onClick={closeModal}>
           <div className={PDFViewerCSS.modal} onClick={(e) => e.stopPropagation()}>
             <div className={PDFViewerCSS.modalHeader}>
-              <h3>{title}</h3>
+              <h3>{title} ({openPdf.language})</h3>
               <button className={PDFViewerCSS.closeButton} onClick={closeModal} aria-label="Close">
                 <FaTimes />
               </button>
             </div>
             
             <div className={PDFViewerCSS.pdfContainer}>
-              {pdfFile ? (
-                <iframe
-                  src={pdfFile}
-                  title={title}
-                  className={PDFViewerCSS.pdfFrame}
-                  onLoad={() => {
-                    // PDF viewer will handle page loading
-                  }}
-                  onError={() => {
-                    alert('PDF file could not be loaded. Please check if the file exists.');
-                  }}
-                />
-              ) : (
-                <div className={PDFViewerCSS.pdfError}>
-                  <p>PDF file not found: {pdfUrl.split('/').pop()}</p>
-                  <p>Please ensure the file exists in src/assets/articles/</p>
-                </div>
-              )}
+              <iframe src={openPdf.url} title={title} className={PDFViewerCSS.pdfFrame} />
             </div>
             
             <div className={PDFViewerCSS.modalFooter}>
-              <button 
+              <a
                 className="button buttonQuiet"
-                onClick={handleDownload}
+                href={openPdf.url}
+                download={`${title} (${openPdf.language}).pdf`}
               >
                 <FaDownload /> Download PDF
-              </button>
+              </a>
             </div>
           </div>
         </div>,

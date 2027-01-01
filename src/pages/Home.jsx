@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import { FaPlay } from "react-icons/fa";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import Lightbox from "../components/Lightbox";
@@ -90,6 +91,10 @@ function Home() {
           </ul>
           <Link to="/about">Full career history</Link>
         </section>
+
+        <Link to="/media" className={HomeCSS.watch}>
+          <FaPlay size={12} /> Watch her story
+        </Link>
       </main>
       <Footer />
       {openIndex !== null && (
